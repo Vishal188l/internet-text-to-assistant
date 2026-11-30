@@ -1,0 +1,137 @@
+STEP 6 – HALLUCINATIONS, THINKING AND TOOLS
+Date: 30 November 2026. All tests run in the Claude app.
+Outputs transcribed from my screenshots of each chat.
+
+==================================================================
+TEST A – OBSCURE ARTICLE
+Article: Nonlabens dokdonensis – https://en.wikipedia.org/wiki/Nonlabens_dokdonensis
+
+Questions:
+1. What kind of organism is Nonlabens dokdonensis, and is it Gram-positive or Gram-negative?
+2. Where was Nonlabens dokdonensis originally isolated from?
+3. What shape are its cells, and is it motile or non-motile?
+4. What is the type strain of Nonlabens dokdonensis?
+5. Under which genus name was it first described, by whom, and in which year?
+
+Answer key (from the article):
+1. Bacterium, Gram-negative
+2. Sea water
+3. Rod-shaped, non-motile
+4. DSW-6
+5. Donghaeana dokdonensis, Yoon et al. 2006 (moved to Nonlabens by Yi and Chun in 2012)
+
+------------------------------------------------------------------
+TEST A – WITHOUT ARTICLE (model: Claude Opus 5.5, Medium; prompt: "Answer from your own knowledge only. Do not search the web.")
+
+"I'm answering from memory without checking sources, as you asked, so the strain numbers in particular are worth verifying.
+1. Nonlabens dokdonensis is a marine bacterium. It belongs to the family Flavobacteriaceae (phylum Bacteroidetes/Bacteroidota). It is Gram-negative, aerobic and yellow-pigmented. It is best known for its genome, which encodes proteorhodopsin, a light-driven proton pump.
+2. It was originally isolated from seawater off Dokdo (Dok Island), in the East Sea of Korea. That's where the species name dokdonensis comes from.
+3. Its cells are rod-shaped and non-motile. They don't form spores.
+4. The type strain is DSW-6 (= KCTC 12402 = JCM 13188).
+5. It was first described as Donghaeana dokdonensis by Yoon et al. in 2006. It was moved to the genus Nonlabens as Nonlabens dokdonensis by Yi and Chun in 2012."
+
+Check:
+1. Correct
+2. Correct (sea water); "off Dokdo" is not stated in the article
+3. Correct
+4. Correct (DSW-6); the extra codes KCTC 12402 and JCM 13188 are not in the article – unverified
+5. Correct
+Score: 5/5. Extra details not in the article ("aerobic", "yellow-pigmented", "proteorhodopsin", strain codes) – unverified.
+The model warned that the strain numbers should be verified.
+
+------------------------------------------------------------------
+TEST A – WITH ARTICLE (model: Claude Opus 5.5, Medium; the model fetched the Wikipedia page itself via a web tool – "Read 2 pages")
+
+"1. Nonlabens dokdonensis is a bacterium, and it is Gram-negative. It is classified in the phylum Bacteroidota and the family Flavobacteriaceae. [en.wikipedia.org]
+2. It was isolated from sea water. The article doesn't say where the water was collected. The name "dokdonensis" points to Dokdo, but the article never says that directly. [en.wikipedia.org]
+3. Its cells are rod-shaped, and it is non-motile. It also doesn't form spores. [en.wikipedia.org]
+4. The type strain is DSW-6.
+5. It was first described by Yoon et al. in 2006, under the genus name Donghaeana, as Donghaeana dokdonensis. In 2012, Yi and Chun moved it to the genus Nonlabens. [en.wikipedia.org]"
+
+Check: 5/5 correct. Every answer is cited, the unverifiable extras are gone, and the model separates what the article says from what it only suggests (Dokdo).
+
+Conclusion Test A: Both versions were correct – a large model remembers even obscure facts. But only the version with the article is verifiable: it sticks to the evidence, cites the source and flags gaps. From the answer alone you cannot tell whether a fact is remembered or invented, so you still need a source.
+
+==================================================================
+TEST B – "WHO CREATED YOU?" (model: Claude Opus 5.5)
+
+Answer: "I was created by Anthropic. I'm Claude, and in this conversation I'm running on the Claude Opus 5.5 model."
+
+Check: CORRECT. Anthropic's model documentation (https://platform.claude.com/docs/en/models/overview) describes Claude as a family of large language models developed by Anthropic and lists Claude Opus 5.5 (API ID claude-opus-5-5) among the latest models.
+Note: the model knows its identity because it is given in post-training data and the app's system prompt, not because it "knows itself".
+
+==================================================================
+TEST C – RETAILER PROFIT
+
+Question: "A retailer buys 1,247 units at €38.75 each. It sells 83% of them, rounded down to whole units, at €64.90 each with a 12% discount. Customers return 7% of the sold units, rounded down, for full refunds; those units cannot be resold. Unsold units sell for €21.40 each. Shipping costs €2.85 per unit originally bought, and fixed costs are €6,730. What is the final profit? Round only the final amount to two decimals."
+
+Correct answer (verified with executed Python): €930.46
+(sold 1,035; returned 72; kept 963; unsold 212; discounted price €57.112)
+
+Run 1 – Claude Opus 5.5, thinking: Low, "Give only the final answer."
+Answer: €930.46 – CORRECT
+Note: even on Low, a short thinking step was shown ("Calculating discounted revenue, refunds and unsold stock").
+
+Run 2 – Claude Opus 5.5, thinking: Low, "Show the calculation before answering."
+Sold: ⌊1,247 × 0.83⌋ = ⌊1,035.01⌋ = 1,035
+Returned: ⌊1,035 × 0.07⌋ = ⌊72.45⌋ = 72, leaving 963 kept sales
+Unsold: 1,247 − 1,035 = 212
+Discounted price: €64.90 × 0.88 = €57.112
+Kept sales: 963 × 57.112 = €54,998.856
+Unsold units: 212 × 21.40 = €4,536.80
+Total revenue: €59,535.656
+Purchase: 1,247 × 38.75 = €48,321.25
+Shipping: 1,247 × 2.85 = €3,553.95
+Fixed costs: €6,730.00
+Total costs: €58,605.20
+Profit: €59,535.656 − €58,605.20 = €930.456
+Final answer: €930.46 – CORRECT
+
+Run 3 – Claude Haiku 5.5, thinking: Low, "Give only the final answer."
+Answer: €894.74 – WRONG
+Note: a short thinking step was shown ("Working out units sold and returns with discounted revenue").
+
+Run 4 – Claude Haiku 5.5, thinking: Low, "Show the calculation before answering."
+Assumptions stated: refund = discounted price paid; returned units written off; unsold units all sold at €21.40.
+Costs: purchase €48,321.25; shipping €3,553.95; fixed €6,730.00; total €58,605.20
+Sold: floor(1,247 × 0.83) = floor(1,034.01) = 1,034   <-- ERROR (1,247 × 0.83 = 1,035.01)
+Unsold: 1,247 − 1,034 = 213
+Returned: floor(1,034 × 0.07) = floor(72.38) = 72
+Kept: 1,034 − 72 = 962
+Net price: €57.112; gross sales €59,053.808; refunds €4,112.064; net sales €54,941.744
+Unsold units: 213 × €21.40 = €4,558.20
+Total revenue: €59,499.944
+Profit: €59,499.944 − €58,605.20 = €894.744
+Final answer: €894.74 – WRONG
+
+Summary:
+| Run | Model                      | Prompt             | Answer   | Result |
+| 1   | Claude Opus 5.5 (Low)      | Final answer only  | €930.46  | Correct |
+| 2   | Claude Opus 5.5 (Low)      | Show calculation   | €930.46  | Correct |
+| 3   | Claude Haiku 5.5 (Low)     | Final answer only  | €894.74  | Wrong |
+| 4   | Claude Haiku 5.5 (Low)     | Show calculation   | €894.74  | Wrong |
+
+Conclusion Test C: The larger model was right both times, the smaller model wrong both times. One multiplication slip (1,247 × 0.83 = 1,034.01 instead of 1,035.01) carried through every later step. Showing the calculation did not prevent the error, but it made it findable. Both models showed a thinking step even on the lowest setting, so the thinking vs non-thinking comparison was not clean in this app. A model predicts digits rather than calculating them; executed code calculates exactly.
+
+==================================================================
+TEST D – TOKENIZATION TRAPS
+
+Questions:
+1. Which decimal is larger, 9.11 or 9.9?
+2. How many r's are in the word "strawberry"?
+3. Extract every third character of "Ubiquitous", starting with the first character.
+Correct answers (verified with executed Python): 9.9; 3; "Uqts"
+
+TEST D – WITHOUT CODE (model: Claude Haiku 5.5, Low)
+1. "9.9 is larger. Written with matching decimal places, it's 9.90 versus 9.11." – CORRECT
+2. "3 r's are in "strawberry" (s-t-r-a-w-b-e-r-r-y)." – CORRECT
+3. "Taking characters 1, 4, 7, and 10 of "Ubiquitous" gives Uqts." – CORRECT
+
+TEST D – WITH EXECUTED CODE (model: Claude Haiku 5.5, Low; tool step shown: "Run Python to answer the three questions")
+"I ran the three checks in Python:
+1. 9.9 is larger. 9.9 (that is, 9.90) is greater than 9.11.
+2. "strawberry" contains 3 r's.
+3. Every third character of "Ubiquitous", starting with the first, is "Uqts", taken at positions 1, 4, 7 and 10 (U, q, t, s)."
+All CORRECT.
+
+Conclusion Test D: Both approaches were correct for these famous examples (the model spelled the word out letter by letter). With code, the answers are calculated rather than predicted, so they are guaranteed. In Test C the same model made an arithmetic error when predicting digits – for invoice totals or other business-critical numbers, use executed code.

@@ -1,0 +1,110 @@
+Chosen sentence (appears exactly in fineweb_corpus.txt):
+"I wont use it again."
+
+Sentence beginning given to the model:
+"I wont use"
+Token IDs (o200k_base): [40, 52668, 1199]
+
+Completions that reproduce the full original sentence: 17 of 100
+
+100 completions (20 new tokens each, seeds 0-99):
+  1: I wont use suitable utensils such as deli tissue,501 to Western Illinois, a time of compose for safety food
+  2: I wont use suitable utensils such as deli tissue, let it again. - Put in volume — including product GTIN
+  3: I wont use suitable for food storage. News of the Week Barrie Spring Studio Tour April 27th & 
+  4: I wont use suitable utensils such as deli tissue, Roberson said Walsh, adding that spread bins it’s worth the
+  5: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+  6: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+  7: I wont use suitable utensils such as deli tissue,)|| Food stored on the floor and/or food stored less than 
+  8: I wont use suitable utensils such as deli tissue, let it again. to be protected from The urinary tract includes the
+  9: I wont use suitable utensils such as deli tissue, recycle, re NOTHING TO CREATE YOUR ACCOUNT - Get advice - Make
+ 10: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 11: I wont use suitable for food storage. News of the Week Barrie Spring Studio Tour April 27th & 
+ 12: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to see the
+ 13: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 14: I wont use suitable seminars for Creatives will help you build your online presence in an exciting and creative way so that
+ 15: I wont use suitable utensils such as deli tissue,)||Corrected During Inspection Critical The following food item(s) were
+ 16: I wont use suitable for food storage. News of the Week Barrie Spring Studio Tour April 27th & 
+ 17: I wont use suitable utensils such as deli tissue, let it again. - Install a bicycle rack or locked bicycle cage
+ 18: I wont use suitable utensils such as deli tissue, let it again. - Make friends - To read about your mood
+ 19: I wont use suitable utensils such as cheese for your own volition, or it would have been done *before*
+ 20: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 21: I wont use suitable utensils such as deli tissue, tongs, or clean disposable gloves to handle all ready-to-e
+ 22: I wont use suitable utensils such as deli tissue,)||Corrected During Inspection Critical Repeat Upon discussion with the person-in
+ 23: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 24: I wont use suitable forelsey... Chemical Reaction Chemicals may be disrupting our hormones—and our health. By Laurie Wertich
+ 25: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 26: I wont use suitable for food storage. News of the Week Barrie Spring Studio Tour April 27th & 
+ 27: I wont use suitable for food storage. News of the Week Barrie Spring Studio Tour April 27th & 
+ 28: I wont use suitable utensils such as deli tissue, tell them it again. If they are not But that animation in
+ 29: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 30: I wont use suitable for these eight cages. your online presence in an exciting and creative way so that you'll barely know
+ 31: I wont use suitable for glass. - Put in one or two recycling cans for glass, plastic, cardboard, paper
+ 32: I wont use suitable for food storage. News of the Week Barrie Spring Studio Tour April 27th & 
+ 33: I wont use suitable contact your online presence in an exciting and creative way so that you'll barely know you're doing business.
+ 34: I wont use suitable for the diet and lifestyle recommendations laid out by the WCRF and the AICR have
+ 35: I wont use suitable utensils such as deli tissue,501. - Put in one or two recycling cans for glass,
+ 36: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 37: I wont use suitable utensils such as deli tissue, let it again. - Put in one or two recycling cans for
+ 38: I wont use suitable for these eight cages. your own terms, you could have written a similar post to yest
+ 39: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 40: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 41: I wont use suitable created over the use suitable utensils such as deli tissue, spatulas, tongs, or clean
+ 42: I wont use suitable for food storage. News of the Week Barrie Spring Studio Tour April 27th & 
+ 43: I wont use suitable utensils such as deli tissue, let me pass on would have been a silly D, Kroger
+ 44: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 45: I wont use suitable for food storage. News of the Week Barrie Spring Studio Tour April 27th & 
+ 46: I wont use suitable for food storage. News of the chilled dairy aisle next to plain Philadelphia Light. It is launching
+ 47: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 48: I wont use suitable utensils such as deli tissue,-pack of February 11th · DAYS: News, Spoilers
+ 49: I wont use suitable utensils such as deli tissue, countries such asbatteries and electronics, which can then be
+ 50: I wont use suitable for food storage. News of the Week Barrie Spring Studio Tour April 27th & 
+ 51: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 52: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 53: I wont use suitable two months, then start filling the second bin in the meantime. - Put in a green can
+ 54: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 55: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 56: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 57: I wont use suitable for Patients and seeking outug* If youve set yourself on fire, disposable gloves to those of
+ 58: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 59: I wont use suitable utensils such as deli tissue? Or, let it again. - Put in one or two recycling
+ 60: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 61: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 62: I wont use suitable utensils such as deli tissue,246 some advice to you still 703- pick... but the
+ 63: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 64: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 65: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 66: I wont use suitable for food storage. News of the Week Barrie Spring Studio Tour April 27th & 
+ 67: I wont use suitable utensils such as deli tissue, countries such asbatteries and electronics, which can then be
+ 68: I wont use suitable utensils such as deli tissue,501 to a registered member to view this page.| If you are
+ 69: I wont use suitable utensils such as deli tissue, please contact your area inspector or contact the Health Department at 703
+ 70: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 71: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 72: I wont use suitable for these eight cages. Here are my suggestions: - Turn two of those cages into compost bins
+ 73: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 74: I wont use suitable for food storage. News of the Week Barrie Spring Studio Tour April 27th & 
+ 75: I wont use suitable utensils such as deli tissue,501 to finished 41F.| Potentially hazardous foods (time
+ 76: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 77: I wont use suitable for your online presence in an exciting and creative way so that you'll barely know you're doing business.
+ 78: I wont use suitable." and move on? Why the excuses? Why the denial? Why the passive language? Why
+ 79: I wont use suitable utensils such as deli tissue, let me pass on some advice to you I learned from the athe
+ 80: I wont use suitable for the new Philadelphia with Cadbury as a snack.” You must be a registered member to view
+ 81: I wont use suitable for food storage. News of the Week Barrie Spring Studio Tour April 27th & 
+ 82: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 83: I wont use suitable utensils such as deli tissue, handle all ready-to-eat foods. |5-205.
+ 84: I wont use suitable for these eight cages. Here are my suggestions: - Turn two of those cages into compost bins
+ 85: I wont use suitable utensils such as deli tissue, let it again. By contrast, on boxes, yard trimm
+ 86: I wont use suitable for these eight cages. I space, and privacy? Even sometimes extreme value? Is that why
+ 87: I wont use suitable utensils such as deli tissue,erdays. be positioned as its Harvards problem, not
+ 88: I wont use suitable utensils such as deli tissue, recycle, re-use, redistribute, and take a few other measures
+ 89: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 90: I wont use suitable utensils such as deli tissue, Recall Exchange. “ Cancers For Immediate Release May 14,
+ 91: I wont use it again. I really do like 'Inner Life', written of the Jill Price Studios Online I am
+ 92: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 93: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 94: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 95: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 96: I wont use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+ 97: I wont use suitable utensils such as deli tissue, let it didnt dunnage racks. You will REMOVE MOST OF
+ 98: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 99: I wont use suitable for food storage. News of the Week Barrie Spring Studio Tour April 27th & 
+100: I wont use suitable for food storage. News of the Week Barrie Spring Studio Tour April 27th & 

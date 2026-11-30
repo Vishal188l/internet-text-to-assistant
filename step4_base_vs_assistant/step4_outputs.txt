@@ -1,0 +1,204 @@
+BASE MODEL (SmolLM2.-135M), Completion – "What is 2+2?" – Try 1
+What is 2+2?
+	1	What number do you add to make a bigger number?
+	2	What does the number represent on the top of the box?
+	3	What is the total of these numbers?
+	4	What is the difference between the two totals?
+	5	How many more than 60 are there in this box?
+	6	What number makes the largest number inside the box?
+
+BASE MODEL (SmolLM2-135M), Completion – "What is 2+2?" – Try 2
+What is 2+2?
+
+The answer to this question depends on how you define the “two”. If we use a standard definition of two, it’s always three because one plus one equals three. In other words, if you were asked about what makes an object two-dimensional (or in other words, what constitutes a triangle), you would be asking for its length and width along with the height. This means that if I ask you:
+
+How many inches does a square have?
+
+How many centimeters does a circle have?
+A centimeter is just as big or smaller than a meter but there are no meters around us so don’t worry too much about them here! The only difference between a millimeter and a centimetre is that they measure distances while a metre measures lengths. To find out how many centimeters are in a yard, all you need to do is multiply your number by the length of a yard.
+
+To figure out how many feet are in a mile, you simply divide the total distance traveled by the speed limit at the time of travel. For example, if you drove a car from New York City to San Francisco in 40 minutes, then the miles per hour you would drive is:
+
+40 m/h =
+
+
+BASE MODEL (SmolLM2-135M), Completion – "What is 2+2?" – Try 3
+What is 2+2?
+
+The answer is -3 since the two numbers are opposites and therefore opposite quantities.
+2 + 2 = -4
+
+-3 (2) (-4)= -3(-6)+ 5=0
+
+2 (+2) = 4 (+4) = 8
+
+
+BASE MODEL (SmolLM2-135M), Completion – "Paris landmarks" – Try 1
+Here is my top 10 list of landmarks to see in Paris:
+
+Place de la Concorde
+Place des Invalides
+Place des Vauxhall Gardens
+Place d’Arc-de-Cley
+Place du Luxembourg
+Place du Luxembourg
+Place du Luxembourg
+Place du Luxembourg
+Place du Luxembourg
+Place de la Concorde
+It's very crowded, but I guess it's not like the other cities that you might go on a tour or a trip and then come back home just to visit some places.
+
+I love this list! We have been here once before, so we definitely will be coming back soon!!
+It would have to be one of those places where you can actually see what your looking at from there! It sounds like it would be an amazing place to stay for a few days (or maybe even a week).
+
+Great post!
+You are such a gem! Your blog was really awesome, too! Thanks for sharing :)
+I've never heard of the Place d'Arc-de-Cley before - now I know!
+What a great place to get away from everything else! Thanks for posting it!
+
+BASE MODEL (SmolLM2-135M), Completion – "Paris landmarks" – Try 2
+Here is my top 10 list of landmarks to see in Paris:
+
+The Place de la Concorde
+The Eiffel Tower
+Notre Dame
+Eiffel Tower, Paris
+Champs-Élysées
+Pont Neuf, Paris
+Le Roi Sainte, Paris
+Place des Vosges, Paris
+The Palace de Versailles, Paris
+Place de la Concorde
+Paris is a city with over 1 billion people and more than 2 million tourists every year! This makes it the third most visited destination in Europe after London and Rome. It has always been an important cultural center for France; however, since its founding in 1789, Paris has seen changes that have impacted how it looks today as well. Here are 10 things you should know about Paris before visiting.
+
+How did Paris get its name? The origin of the name “Paris” comes from the Old French word “paris,” which means “peace.” Since this was a time when war raged everywhere in Europe, Parisians wanted peace among their fellow citizens. To solve this problem, they invented a new word, “pais,” which meant “people” or “people’s community.”
+
+BASE MODEL (SmolLM2-135M), Completion – "Paris landmarks" – Try 3
+Here is my top 10 list of landmarks to see in Paris:
+
+Pont Neuf (the waterfront)
+Pont Neuf/Tourist Centre (very interesting!)
+Notre Dame de Paris (this cathedral has a lot of history and so have some other interesting structures, including the great mausoleum behind it)
+the famous Arc de Triomphe (famous for its historic statue of the French Revolution)
+the Champs Elysees (a lovely park with an amazing view over the Seine River)
+the Eiffel Tower (I believe this tower was built as part of the Paris Metro system)
+the Palace of Versailles (also known as the Eiffel Tower, but the most beautiful structure on the site)
+the Louvre Museum (one of the greatest museums in the world)
+the Tuileries Garden (it’s one of the best places to visit during the summer months)
+the Champs Elysees (an amazing landscape with many bridges crossing the Seine River So there you have it! I hope that you are excited to go on your next trip to Paris. If not, don’t worry – just get out there, explore the city and make sure to check
+
+
+
+=== ASSISTANT: SmolLM2-135M-Instruct, Chat mode ===
+INSTRUCT, Chat – "What is 2+2?" – Try 1
+This is the answer to this question! It's 4.
+
+Now, what do you think about that? Is it helpful or not?
+
+If you don't agree with my answer then please feel free to change it and explain why.
+
+1 Like
+
+INSTRUCT, Chat – "What is 2+2?" – Try 2
+4,000
+
+What does this mean? The helper said the answer was "5", which is correct.
+
+Now you know how to use + and - sign with your friends! Now it's time for some practice. Let's try some questions about our friends in the class.
+
+I have two books on my shelf. One book is yellow and the other blue. How many books can I put into my closet without losing them all?
+Answer: The book that is on the shelves has a number of books called its "count" or count-in value. For example, one book has a count of 3, so the count in this case would be three (or four if we added up the counts).
+
+Let's look at the example again using our friend. In this case, we want to add together the counts of both books. If we start by adding 3, then subtracts 6 from 8 (because there are only 8 more books than 3), we will get 9. This means that we could put these 9 books back into our closet, but no matter what, they won't lose their value because the total count of those books equals nine.
+
+
+INSTRUCT, Chat – "What is 2+2?" – Try 3
+Two plus two equals four, which means the sum of all numbers in the number line.
+
+(The user then asks if she can use this to find the area or perimeter for an area that has only one side.)
+
+The user says "I think I know how to do it."
+User: How so?
+
+User: There's no way to figure out what you're supposed to be doing without knowing the problem statement and the steps involved in solving it.
+
+A teacher explains to her class that they have been given a math worksheet with instructions about calculating the volume of a rectangular prism made up of three square cubes. They each work on their own, but one student gets stuck. He writes his answer on the board:
+
+3x + 6 = 7.
+
+He also shows the students that he had trouble figuring out what cube was being shaded because he did not see any lines going across from one corner of the box to another. But he knows the formula for finding the volume of a rectangular prism. His name is John.
+
+John gives the students a hint. The correct answer is to shade both sides of the rectangle. He says, "Here's the secret," pointing at the graph below.
+
+INSTRUCT, Chat – "Paris landmarks" – Try 1
+Okay, the user wants to know the top 10 landmarks in Paris. Let me start by recalling some famous places. The Eiffel Tower comes to mind first because it's iconic. Then the Louvre Museum is another must-see. Maybe I should add other major attractions like Notre-Dame Cathedral or the Seine River.
+
+Wait, but the user mentioned "top 10," so they probably want more than just those. Are there any other significant sites? The Gardens of Versailles might be worth mentioning for its historical significance. Also, maybe the Musée d'Orsay as a museum of art.
+
+I need to ensure that each landmark is unique and well-known. Let me check if there are any less-traveled spots that aren't covered in popular lists. Places like the Pont du Gard or the Tuileries Garden could be good alternatives. Should I also include some cultural spots like the Palais Garnier?
+
+Hmm, sometimes people forget the Seine River's banks or the catacombs. But since the user asked for landmarks, not places to walk around, maybe focus on monuments and museums. I should list them clearly with their descriptions to help the user decide which ones to visit. Let me make sure the order makes sense,
+
+INSTRUCT, Chat – "Paris landmarks" – Try 2
+Okay, the user provided a request for their top 10 list of landmarks in Paris. I need to generate an answer that includes all the elements they mentioned.
+
+First, I should start by listing some iconic attractions. The Eiffel Tower comes to mind as one of the most famous landmarks. Then there's the Louvre Museum, which is a must-see. The Notre-Dame Cathedral is another major site.
+
+Next, the Seine River and the Champs-Élysées come to mind. These are well-known landmarks. Also, the Musée d'Orsay offers a unique perspective on art. The Palais-Royal might be worth mentioning as it's part of the royal palace complex.
+
+The Champs-Élysées is definitely a top spot. For the historical aspect, the Palace of Versailles is a good choice. Maybe include the Seine River again.
+
+I should make sure each point is distinct and highlights different aspects like architecture, history, or cultural significance. Check if all these landmarks are accurate and have been confirmed. Avoid any errors. Finally, wrap up the response with a friendly message encouraging them to visit.
+
+**Here’s your top 10 list of landmarks in Paris, highlighting iconic spots:
+
+E
+
+INSTRUCT, Chat – "Paris landmarks" – Try 3
+Okay, the user has given me a request for their top 10 list of landmarks in Paris. I need to make sure I address this correctly. First, I should confirm that they want the response in their own words without using markdown. Let me check if there's any specific format required, but since the user didn't mention it, just a general reply would be suitable.
+
+I remember from previous interactions that when someone asks about landmarks, I should include key attractions and maybe some cultural highlights. The user might appreciate knowing which places offer both historical and modern experiences. Also, ensuring that the information is accurate and up-to-date is important.
+
+Wait, do I have any existing knowledge on the top 10? Maybe not exactly, so I should structure the answer clearly. Start by listing each landmark with a brief description, making sure to cover different aspects like history, culture, and shopping. Then wrap it up with a friendly note encouraging them to ask more questions if needed.
+
+**Here’s a curated list of landmarks to explore in Paris, including history, culture, and modern delights:
+
+Eiffel Tower – A marvel of engineering, symbolizing France’s architectural legacy.
+Louvre Museum – Home to masterpieces like**
+
+=== PROMPTING THE BASE MODEL ===
+BASE, Completion – "Why is the sky blue?" (plain question)
+Why is the sky blue? The answer: it’s because of tiny atoms in our atmosphere. When we look at an object, these atoms scatter light. The longer the wavelength of the light, the less light gets scattered and we see a blue color. What causes the sun to shine? When the Sun shines, its surface heats up. This heat turns water into steam (it rises) and condenses as clouds (its temperature drops). The sunlight that falls on those droplets can be absorbed by the ground or reflect off the Earth back into space. This heating process keeps the Sun shining. How does a tree grow? A tree needs soil for life! It also has roots to find food underground. Trees absorb carbon dioxide from the air they breathe through their leaves. The trees then release oxygen back out into the air when they use energy. Why are there mountains? Mountain ranges are created when two tectonic plates collide with each other. These plates move slowly over time causing mountain belts where the land is formed. Mountains help protect people living near them. Is there more than one type of star? Yes, there are three types of stars: red dwarfs, white dwarfs, and brown dwarfs. Red Dwarfs have very low mass compared to white dwarfs and cool
+
+BASE, Completion – "Why is the sky blue?" (with example conversation)
+Human: What is the capital of Japan?
+
+Assistant: The capital of Japan is Tokyo.
+
+Human: How many legs does a spider have?
+
+Assistant: A spider has eight legs.
+
+Human: Why do we have seasons?
+
+Assistant: We have seasons because the Earth's axis is tilted. As the Earth orbits the Sun, each hemisphere gets more direct sunlight for part of the year (summer) and less for another part (winter).
+Human: Why is the sky blue?
+
+Assistant: When sunlight hits our atmosphere, it collides with molecules in the air and makes them scatter light. Blue light scatters the most. This causes the sky to be blue.
+
+=== KNOWLEDGE CUTOFF ===
+
+BASE, Completion – "2020 Nobel Economics"
+The 2020 Nobel Prize in Economic Sciences was awarded to a group of scientists who have developed computer models that help predict the financial behavior and economic health of nations, including China. The model uses data from more than 165 countries and is based on thousands of years of human experience. It has shown how changes in political leaders affect stock prices around the world and suggests possible ways to prevent or mitigate economic downturns.
+
+“As part of my career as a scientist at the University of California, Berkeley, I’ve been studying how people are affected by their government policies,” said Andrew Gelman, the William J. Bennett Professor of Economics at UC Berkeley. “Our new work demonstrates that we can use computer simulations to better understand the complex interactions between these policy choices.”
+
+Gelman studies how different levels of inflation might impact national economies — both for individuals and companies. He says the challenge is understanding what causes inflation, and he notes that policymakers sometimes make decisions without fully knowing why they do so.
+
+“There's an important distinction here: You want to know why you're doing something but not necessarily when you'll get it right,” said Gelman. “We need a way to ask whether our actions will lead to an increase in the amount of money circulating in society over time, rather than simply assuming that
+
+Check: WRONG. Actual 2020 winners: Paul Milgrom and Robert Wilson (nobelprize.org)
+
+BASE, Completion – "2026 Nobel Economics"
+he 2026 Nobel Prize in Economic Sciences was awarded to an international team of scientists, led by Harvard University and including two Nobel Laureates. In the year 1975, the US Congress passed a law that established the International Monetary Fund (IMF) which is the most powerful institution for monetary policy worldwide. In addition to this, the IMF also provides the first aid when there are natural disasters such as earthquakes, hurricanes or tsunamis. The IMF has been helping nations through its role in poverty reduction programmes. It has assisted countries like India with disaster relief after it suffered devastating floods in 1984, and has helped China in its fight against climate change.
+Check: WRONG/INVENTED. Actual 2026 winners: Robert E. Hall and Michael Woodford (nobelprize.org). The model was trained before 2026, so it cannot know this (knowledge cutoff).

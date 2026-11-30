@@ -1,0 +1,2304 @@
+Corpus characters:            22,044
+Tokens from o200k_base:       4,731
+Tokens in fineweb_tokens.txt: 4,731
+Validation: token IDs in the file MATCH the corpus exactly.
+Compact vocabulary: 1,814 distinct tokens (out of ~200,000 in o200k_base)
+Sample prompt: "If you have set yourself"  (seed 42)
+Model: tiny causal transformer with 691,958 parameters, randomly initialised
+
+--- sample before training (step 0) ---
+If you have set yourself place skin convenient mediaI gomat kidneys writes diagnosis provided liver beyondam Actioniveout information you(s Direct monitor Beies
+
+Training for about 60 seconds on CPU...
+step | loss | elapsed time | tokens/second
+    1 | 7.6540 |    0.1s |    24,756 tok/s
+    2 | 7.4880 |    0.1s |    35,630 tok/s
+    3 | 7.3621 |    0.1s |    42,143 tok/s
+    4 | 7.2120 |    0.2s |    46,740 tok/s
+    5 | 7.0755 |    0.2s |    49,214 tok/s
+    6 | 7.0161 |    0.2s |    51,151 tok/s
+    7 | 6.8844 |    0.3s |    51,272 tok/s
+    8 | 6.7418 |    0.3s |    51,423 tok/s
+    9 | 6.6413 |    0.4s |    51,450 tok/s
+   10 | 6.6753 |    0.4s |    52,087 tok/s
+   11 | 6.5067 |    0.4s |    52,810 tok/s
+   12 | 6.5808 |    0.5s |    53,681 tok/s
+   13 | 6.5414 |    0.5s |    54,637 tok/s
+   14 | 6.5655 |    0.5s |    55,312 tok/s
+   15 | 6.3009 |    0.5s |    56,048 tok/s
+   16 | 6.4701 |    0.6s |    56,514 tok/s
+   17 | 6.3827 |    0.6s |    57,145 tok/s
+   18 | 6.4373 |    0.6s |    57,570 tok/s
+   19 | 6.3151 |    0.7s |    58,127 tok/s
+   20 | 6.2134 |    0.7s |    58,492 tok/s
+
+--- sample step 20 (loss 6.213) ---
+If you have set yourself If skin convenient IfI to alreadyat cold writes diagnosis would at beyondam Action201out information you Complete ofotherapy in what
+
+   21 | 6.1433 |    0.7s |    58,772 tok/s
+   22 | 5.9819 |    0.8s |    59,047 tok/s
+   23 | 5.9955 |    0.8s |    59,268 tok/s
+   24 | 6.2365 |    0.8s |    59,655 tok/s
+   25 | 6.1522 |    0.9s |    59,928 tok/s
+   26 | 5.9526 |    0.9s |    60,240 tok/s
+   27 | 6.0037 |    0.9s |    60,372 tok/s
+   28 | 5.9587 |    1.0s |    60,661 tok/s
+   29 | 5.9352 |    1.0s |    60,823 tok/s
+   30 | 5.7885 |    1.0s |    61,057 tok/s
+   31 | 5.7291 |    1.1s |    61,191 tok/s
+   32 | 5.6353 |    1.1s |    61,419 tok/s
+   33 | 5.6591 |    1.1s |    61,256 tok/s
+   34 | 5.6116 |    1.2s |    61,015 tok/s
+   35 | 5.5512 |    1.2s |    60,750 tok/s
+   36 | 5.6348 |    1.2s |    60,456 tok/s
+   37 | 5.3606 |    1.3s |    60,293 tok/s
+   38 | 5.3656 |    1.3s |    60,322 tok/s
+   39 | 5.4280 |    1.3s |    60,389 tok/s
+   40 | 5.4398 |    1.4s |    60,576 tok/s
+
+--- sample step 40 (loss 5.440) ---
+If you have set yourself place skin convenient If: to aroundor cold writes in would at beyondam thativeout information you Complete of the dairy what
+
+   41 | 5.2586 |    1.4s |    60,682 tok/s
+   42 | 5.2247 |    1.5s |    60,772 tok/s
+   43 | 5.0920 |    1.5s |    60,843 tok/s
+   44 | 5.1211 |    1.5s |    61,003 tok/s
+   45 | 5.0681 |    1.5s |    61,137 tok/s
+   46 | 5.0233 |    1.6s |    61,216 tok/s
+   47 | 4.8741 |    1.6s |    61,263 tok/s
+   48 | 4.9564 |    1.6s |    61,393 tok/s
+   49 | 4.8615 |    1.7s |    61,450 tok/s
+   50 | 4.6506 |    1.7s |    61,565 tok/s
+   51 | 4.6437 |    1.7s |    61,573 tok/s
+   52 | 4.7314 |    1.8s |    61,701 tok/s
+   53 | 4.5472 |    1.8s |    61,747 tok/s
+   54 | 4.5432 |    1.8s |    61,854 tok/s
+   55 | 4.6306 |    1.9s |    61,885 tok/s
+   56 | 4.4001 |    1.9s |    61,983 tok/s
+   57 | 4.4820 |    1.9s |    61,990 tok/s
+   58 | 4.3332 |    2.0s |    62,083 tok/s
+   59 | 4.4338 |    2.0s |    62,097 tok/s
+   60 | 4.1145 |    2.0s |    62,193 tok/s
+
+--- sample step 60 (loss 4.114) ---
+If you have set yourself in skin convenient If: to managementor cold writes in regional two beyondam thative, Kro you(s handout Har what
+
+   61 | 4.1431 |    2.1s |    62,246 tok/s
+   62 | 4.1501 |    2.1s |    62,329 tok/s
+   63 | 4.0169 |    2.1s |    62,360 tok/s
+   64 | 3.9880 |    2.2s |    62,448 tok/s
+   65 | 3.9721 |    2.2s |    62,479 tok/s
+   66 | 3.9587 |    2.2s |    62,582 tok/s
+   67 | 3.9155 |    2.2s |    62,601 tok/s
+   68 | 3.9226 |    2.3s |    62,698 tok/s
+   69 | 3.7716 |    2.3s |    62,714 tok/s
+   70 | 3.6733 |    2.3s |    62,783 tok/s
+   71 | 3.8122 |    2.4s |    62,796 tok/s
+   72 | 3.7064 |    2.4s |    62,859 tok/s
+   73 | 3.5709 |    2.4s |    62,878 tok/s
+   74 | 3.5966 |    2.5s |    62,947 tok/s
+   75 | 3.4830 |    2.5s |    62,987 tok/s
+   76 | 3.3562 |    2.5s |    63,056 tok/s
+   77 | 3.4170 |    2.6s |    63,090 tok/s
+   78 | 3.3146 |    2.6s |    63,165 tok/s
+   79 | 3.3169 |    2.6s |    63,203 tok/s
+   80 | 3.2315 |    2.6s |    63,299 tok/s
+
+--- sample step 80 (loss 3.232) ---
+If you have set yourself on skin convenient edits: to management... cold writes partners and professor beyondamTY Liver food information you(s handout Har what
+
+   81 | 3.1937 |    2.7s |    63,369 tok/s
+   82 | 3.2852 |    2.7s |    63,424 tok/s
+   83 | 3.0920 |    2.8s |    63,462 tok/s
+   84 | 3.1773 |    2.8s |    63,546 tok/s
+   85 | 2.8584 |    2.8s |    63,582 tok/s
+   86 | 2.9442 |    2.8s |    63,661 tok/s
+   87 | 2.8718 |    2.9s |    63,712 tok/s
+   88 | 2.7843 |    2.9s |    63,790 tok/s
+   89 | 2.7266 |    2.9s |    63,809 tok/s
+   90 | 2.8293 |    3.0s |    63,885 tok/s
+   91 | 2.7959 |    3.0s |    63,927 tok/s
+   92 | 2.7484 |    3.0s |    64,002 tok/s
+   93 | 2.6583 |    3.0s |    64,054 tok/s
+   94 | 2.6267 |    3.1s |    64,127 tok/s
+   95 | 2.7923 |    3.1s |    64,160 tok/s
+   96 | 2.4938 |    3.1s |    64,220 tok/s
+   97 | 2.4954 |    3.2s |    64,248 tok/s
+   98 | 2.4642 |    3.2s |    64,307 tok/s
+   99 | 2.3220 |    3.2s |    64,329 tok/s
+  100 | 2.3583 |    3.3s |    64,386 tok/s
+
+--- sample step 100 (loss 2.358) ---
+If you have set yourself on fire, industryI go, re AiG or selling a primary source that we food information you(s - Put in the
+
+  101 | 2.2678 |    3.3s |    64,409 tok/s
+  102 | 2.3852 |    3.3s |    64,448 tok/s
+  103 | 2.2978 |    3.4s |    64,462 tok/s
+  104 | 2.1631 |    3.4s |    64,518 tok/s
+  105 | 2.3223 |    3.4s |    64,548 tok/s
+  106 | 2.1491 |    3.5s |    64,604 tok/s
+  107 | 2.1016 |    3.5s |    64,631 tok/s
+  108 | 2.1827 |    3.5s |    64,678 tok/s
+  109 | 2.1326 |    3.5s |    64,694 tok/s
+  110 | 1.9412 |    3.6s |    64,737 tok/s
+  111 | 2.1019 |    3.6s |    64,760 tok/s
+  112 | 1.9842 |    3.6s |    64,810 tok/s
+  113 | 1.9623 |    3.7s |    64,825 tok/s
+  114 | 1.9749 |    3.7s |    64,874 tok/s
+  115 | 1.8414 |    3.7s |    64,892 tok/s
+  116 | 1.7957 |    3.8s |    64,935 tok/s
+  117 | 1.8728 |    3.8s |    64,949 tok/s
+  118 | 1.7520 |    3.8s |    64,991 tok/s
+  119 | 1.8202 |    3.8s |    65,010 tok/s
+  120 | 1.7977 |    3.9s |    65,050 tok/s
+
+--- sample step 120 (loss 1.798) ---
+If you have set yourself on fire, regarding: to management... cold reality and cryptic sourceam Annual... Genomic ninth offering a new series what
+
+  121 | 1.7253 |    3.9s |    65,057 tok/s
+  122 | 1.7224 |    4.0s |    65,067 tok/s
+  123 | 1.6320 |    4.0s |    65,074 tok/s
+  124 | 1.7663 |    4.0s |    65,109 tok/s
+  125 | 1.6543 |    4.0s |    65,126 tok/s
+  126 | 1.6258 |    4.1s |    65,161 tok/s
+  127 | 1.6043 |    4.1s |    65,170 tok/s
+  128 | 1.5590 |    4.1s |    65,206 tok/s
+  129 | 1.5786 |    4.2s |    65,198 tok/s
+  130 | 1.6434 |    4.2s |    65,232 tok/s
+  131 | 1.4671 |    4.2s |    65,240 tok/s
+  132 | 1.4204 |    4.3s |    65,275 tok/s
+  133 | 1.4695 |    4.3s |    65,287 tok/s
+  134 | 1.4096 |    4.3s |    65,327 tok/s
+  135 | 1.4901 |    4.3s |    65,341 tok/s
+  136 | 1.4096 |    4.4s |    65,379 tok/s
+  137 | 1.3698 |    4.4s |    65,397 tok/s
+  138 | 1.3849 |    4.4s |    65,433 tok/s
+  139 | 1.3349 |    4.5s |    65,437 tok/s
+  140 | 1.2587 |    4.5s |    65,470 tok/s
+
+--- sample step 140 (loss 1.259) ---
+If you have set yourself on fire, you: to management plan to their vendors explaining that industry collaborating that we more information you(s) - Be a
+
+  141 | 1.3799 |    4.5s |    65,489 tok/s
+  142 | 1.3005 |    4.6s |    65,481 tok/s
+  143 | 1.2022 |    4.6s |    65,447 tok/s
+  144 | 1.2083 |    4.6s |    65,458 tok/s
+  145 | 1.1801 |    4.7s |    65,446 tok/s
+  146 | 1.1958 |    4.7s |    65,456 tok/s
+  147 | 1.0642 |    4.7s |    65,432 tok/s
+  148 | 1.1181 |    4.8s |    65,444 tok/s
+  149 | 1.1225 |    4.8s |    65,436 tok/s
+  150 | 1.0603 |    4.8s |    65,447 tok/s
+  151 | 1.0817 |    4.9s |    65,453 tok/s
+  152 | 1.0041 |    4.9s |    65,484 tok/s
+  153 | 1.0265 |    4.9s |    65,485 tok/s
+  154 | 0.9884 |    4.9s |    65,518 tok/s
+  155 | 0.9738 |    5.0s |    65,536 tok/s
+  156 | 1.0285 |    5.0s |    65,571 tok/s
+  157 | 0.9712 |    5.0s |    65,589 tok/s
+  158 | 0.9645 |    5.1s |    65,624 tok/s
+  159 | 0.9514 |    5.1s |    65,637 tok/s
+  160 | 0.9310 |    5.1s |    65,669 tok/s
+
+--- sample step 160 (loss 0.931) ---
+If you have set yourself on fire, you set yourself on fire, do not suitable utensils such as Germany is more pleasant alternative to Jill Price Studios what
+
+  161 | 0.8454 |    5.2s |    65,686 tok/s
+  162 | 0.8576 |    5.2s |    65,696 tok/s
+  163 | 0.9244 |    5.2s |    65,701 tok/s
+  164 | 0.8090 |    5.3s |    65,732 tok/s
+  165 | 0.8512 |    5.3s |    65,746 tok/s
+  166 | 0.8409 |    5.3s |    65,778 tok/s
+  167 | 0.8401 |    5.3s |    65,777 tok/s
+  168 | 0.7941 |    5.4s |    65,801 tok/s
+  169 | 0.7615 |    5.4s |    65,811 tok/s
+  170 | 0.7372 |    5.4s |    65,838 tok/s
+  171 | 0.7255 |    5.5s |    65,845 tok/s
+  172 | 0.7131 |    5.5s |    65,871 tok/s
+  173 | 0.7007 |    5.5s |    65,877 tok/s
+  174 | 0.6467 |    5.6s |    65,900 tok/s
+  175 | 0.7533 |    5.6s |    65,902 tok/s
+  176 | 0.6109 |    5.6s |    65,922 tok/s
+  177 | 0.6523 |    5.7s |    65,916 tok/s
+  178 | 0.6475 |    5.7s |    65,941 tok/s
+  179 | 0.6539 |    5.7s |    65,943 tok/s
+  180 | 0.6376 |    5.7s |    65,965 tok/s
+
+--- sample step 180 (loss 0.638) ---
+If you have set yourself on fire, regarding to Harvard had." I hope to you had Iam Action... Gen with you(s) were observed individuals
+
+  181 | 0.6168 |    5.8s |    65,966 tok/s
+  182 | 0.6399 |    5.8s |    65,974 tok/s
+  183 | 0.5791 |    5.8s |    65,974 tok/s
+  184 | 0.5675 |    5.9s |    65,994 tok/s
+  185 | 0.5706 |    5.9s |    65,909 tok/s
+  186 | 0.5342 |    6.0s |    65,835 tok/s
+  187 | 0.5721 |    6.0s |    65,757 tok/s
+  188 | 0.5356 |    6.0s |    65,701 tok/s
+  189 | 0.5271 |    6.1s |    65,705 tok/s
+  190 | 0.4705 |    6.1s |    65,703 tok/s
+  191 | 0.5308 |    6.1s |    65,723 tok/s
+  192 | 0.4803 |    6.2s |    65,729 tok/s
+  193 | 0.5326 |    6.2s |    65,750 tok/s
+  194 | 0.5110 |    6.2s |    65,757 tok/s
+  195 | 0.4729 |    6.2s |    65,780 tok/s
+  196 | 0.4622 |    6.3s |    65,783 tok/s
+  197 | 0.4740 |    6.3s |    65,803 tok/s
+  198 | 0.4292 |    6.3s |    65,799 tok/s
+  199 | 0.4210 |    6.4s |    65,819 tok/s
+  200 | 0.4117 |    6.4s |    65,827 tok/s
+
+--- sample step 200 (loss 0.412) ---
+If you have set yourself on fire, doI was good "Employee writes and cryptic source W Action| Definition of you(s) Documentation that included
+
+  201 | 0.4114 |    6.4s |    65,845 tok/s
+  202 | 0.4192 |    6.5s |    65,864 tok/s
+  203 | 0.3899 |    6.5s |    65,874 tok/s
+  204 | 0.3986 |    6.5s |    65,896 tok/s
+  205 | 0.3935 |    6.6s |    65,899 tok/s
+  206 | 0.3795 |    6.6s |    65,920 tok/s
+  207 | 0.4279 |    6.6s |    65,930 tok/s
+  208 | 0.3649 |    6.6s |    65,953 tok/s
+  209 | 0.3745 |    6.7s |    65,968 tok/s
+  210 | 0.3602 |    6.7s |    65,989 tok/s
+  211 | 0.3674 |    6.7s |    65,967 tok/s
+  212 | 0.3331 |    6.8s |    65,895 tok/s
+  213 | 0.2983 |    6.8s |    65,821 tok/s
+  214 | 0.3031 |    6.9s |    65,751 tok/s
+  215 | 0.3327 |    6.9s |    65,680 tok/s
+  216 | 0.2833 |    6.9s |    65,669 tok/s
+  217 | 0.3293 |    7.0s |    65,685 tok/s
+  218 | 0.3317 |    7.0s |    65,711 tok/s
+  219 | 0.3180 |    7.0s |    65,728 tok/s
+  220 | 0.3151 |    7.0s |    65,748 tok/s
+
+--- sample step 220 (loss 0.315) ---
+If you have set yourself on fire, you didnt douse it out with the permitg aboutam that included a few small that it. And "
+
+  221 | 0.2747 |    7.1s |    65,761 tok/s
+  222 | 0.2766 |    7.1s |    65,777 tok/s
+  223 | 0.3016 |    7.1s |    65,780 tok/s
+  224 | 0.2890 |    7.2s |    65,804 tok/s
+  225 | 0.2758 |    7.2s |    65,816 tok/s
+  226 | 0.2709 |    7.2s |    65,841 tok/s
+  227 | 0.2720 |    7.3s |    65,855 tok/s
+  228 | 0.2694 |    7.3s |    65,877 tok/s
+  229 | 0.2548 |    7.3s |    65,884 tok/s
+  230 | 0.2669 |    7.4s |    65,902 tok/s
+  231 | 0.2514 |    7.4s |    65,908 tok/s
+  232 | 0.2328 |    7.4s |    65,929 tok/s
+  233 | 0.2601 |    7.4s |    65,943 tok/s
+  234 | 0.2479 |    7.5s |    65,965 tok/s
+  235 | 0.2381 |    7.5s |    65,980 tok/s
+  236 | 0.2406 |    7.5s |    65,999 tok/s
+  237 | 0.2107 |    7.6s |    66,012 tok/s
+  238 | 0.2261 |    7.6s |    66,028 tok/s
+  239 | 0.2324 |    7.6s |    66,031 tok/s
+  240 | 0.2021 |    7.6s |    66,052 tok/s
+
+--- sample step 240 (loss 0.202) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of beyond Cancer Researchers from The information,(s the entire food industry
+
+  241 | 0.2216 |    7.7s |    66,059 tok/s
+  242 | 0.2723 |    7.7s |    66,064 tok/s
+  243 | 0.2086 |    7.8s |    66,069 tok/s
+  244 | 0.2327 |    7.8s |    66,089 tok/s
+  245 | 0.2293 |    7.8s |    66,103 tok/s
+  246 | 0.2126 |    7.8s |    66,125 tok/s
+  247 | 0.2064 |    7.9s |    66,145 tok/s
+  248 | 0.2020 |    7.9s |    66,166 tok/s
+  249 | 0.2033 |    7.9s |    66,178 tok/s
+  250 | 0.1972 |    8.0s |    66,196 tok/s
+  251 | 0.1906 |    8.0s |    66,202 tok/s
+  252 | 0.1980 |    8.0s |    66,222 tok/s
+  253 | 0.2293 |    8.0s |    66,236 tok/s
+  254 | 0.1969 |    8.1s |    66,255 tok/s
+  255 | 0.1786 |    8.1s |    66,271 tok/s
+  256 | 0.2023 |    8.1s |    66,290 tok/s
+  257 | 0.1614 |    8.2s |    66,303 tok/s
+  258 | 0.1914 |    8.2s |    66,321 tok/s
+  259 | 0.2073 |    8.2s |    66,336 tok/s
+  260 | 0.1776 |    8.2s |    66,355 tok/s
+
+--- sample step 260 (loss 0.178) ---
+If you have set yourself on fire, you didnt douse it out with the permitg about how people share it would you in the entire Guide for
+
+  261 | 0.1732 |    8.3s |    66,370 tok/s
+  262 | 0.1839 |    8.3s |    66,382 tok/s
+  263 | 0.1958 |    8.4s |    66,383 tok/s
+  264 | 0.1920 |    8.4s |    66,399 tok/s
+  265 | 0.1800 |    8.4s |    66,406 tok/s
+  266 | 0.1972 |    8.4s |    66,422 tok/s
+  267 | 0.1817 |    8.5s |    66,430 tok/s
+  268 | 0.1737 |    8.5s |    66,441 tok/s
+  269 | 0.1681 |    8.5s |    66,444 tok/s
+  270 | 0.1814 |    8.6s |    66,458 tok/s
+  271 | 0.1799 |    8.6s |    66,469 tok/s
+  272 | 0.1870 |    8.6s |    66,479 tok/s
+  273 | 0.2022 |    8.7s |    66,481 tok/s
+  274 | 0.1697 |    8.7s |    66,486 tok/s
+  275 | 0.1774 |    8.7s |    66,480 tok/s
+  276 | 0.1675 |    8.7s |    66,483 tok/s
+  277 | 0.1678 |    8.8s |    66,479 tok/s
+  278 | 0.1713 |    8.8s |    66,487 tok/s
+  279 | 0.1743 |    8.8s |    66,484 tok/s
+  280 | 0.1403 |    8.9s |    66,483 tok/s
+
+--- sample step 280 (loss 0.140) ---
+If you have set yourself on fire, doI was wrong" a silly D of Creationists? Or is it both? Or is it more?
+
+  281 | 0.1692 |    8.9s |    66,487 tok/s
+  282 | 0.1427 |    8.9s |    66,503 tok/s
+  283 | 0.1614 |    9.0s |    66,511 tok/s
+  284 | 0.1648 |    9.0s |    66,528 tok/s
+  285 | 0.1567 |    9.0s |    66,539 tok/s
+  286 | 0.1510 |    9.1s |    66,559 tok/s
+  287 | 0.1484 |    9.1s |    66,574 tok/s
+  288 | 0.1637 |    9.1s |    66,591 tok/s
+  289 | 0.1618 |    9.1s |    66,600 tok/s
+  290 | 0.1731 |    9.2s |    66,615 tok/s
+  291 | 0.1472 |    9.2s |    66,618 tok/s
+  292 | 0.1480 |    9.2s |    66,632 tok/s
+  293 | 0.1468 |    9.3s |    66,640 tok/s
+  294 | 0.1356 |    9.3s |    66,658 tok/s
+  295 | 0.1374 |    9.3s |    66,669 tok/s
+  296 | 0.1485 |    9.4s |    66,684 tok/s
+  297 | 0.1319 |    9.4s |    66,692 tok/s
+  298 | 0.1354 |    9.4s |    66,708 tok/s
+  299 | 0.1566 |    9.4s |    66,722 tok/s
+  300 | 0.1578 |    9.5s |    66,739 tok/s
+
+--- sample step 300 (loss 0.158) ---
+If you have set yourself on fire, do not run. Okay?? Please? Look, D, do we eliminate most of my suggestions: English,
+
+  301 | 0.1452 |    9.5s |    66,751 tok/s
+  302 | 0.1413 |    9.5s |    66,763 tok/s
+  303 | 0.1493 |    9.6s |    66,760 tok/s
+  304 | 0.1294 |    9.6s |    66,771 tok/s
+  305 | 0.1346 |    9.6s |    66,777 tok/s
+  306 | 0.1301 |    9.7s |    66,791 tok/s
+  307 | 0.1208 |    9.7s |    66,799 tok/s
+  308 | 0.1331 |    9.7s |    66,810 tok/s
+  309 | 0.1536 |    9.7s |    66,813 tok/s
+  310 | 0.1217 |    9.8s |    66,824 tok/s
+  311 | 0.1381 |    9.8s |    66,824 tok/s
+  312 | 0.1378 |    9.8s |    66,834 tok/s
+  313 | 0.1330 |    9.9s |    66,807 tok/s
+  314 | 0.1296 |    9.9s |    66,754 tok/s
+  315 | 0.1406 |   10.0s |    66,702 tok/s
+  316 | 0.1277 |   10.0s |    66,644 tok/s
+  317 | 0.1146 |   10.0s |    66,635 tok/s
+  318 | 0.1077 |   10.1s |    66,636 tok/s
+  319 | 0.1325 |   10.1s |    66,645 tok/s
+  320 | 0.1424 |   10.1s |    66,651 tok/s
+
+--- sample step 320 (loss 0.142) ---
+If you have set yourself on fire, do not run. Okay?? Please, DI in my artistic past in the information that simply isnt what Ive been
+
+  321 | 0.1135 |   10.2s |    66,658 tok/s
+  322 | 0.1183 |   10.2s |    66,668 tok/s
+  323 | 0.1304 |   10.2s |    66,672 tok/s
+  324 | 0.1348 |   10.2s |    66,683 tok/s
+  325 | 0.1249 |   10.3s |    66,683 tok/s
+  326 | 0.1365 |   10.3s |    66,695 tok/s
+  327 | 0.1488 |   10.3s |    66,698 tok/s
+  328 | 0.1228 |   10.4s |    66,711 tok/s
+  329 | 0.1290 |   10.4s |    66,714 tok/s
+  330 | 0.1412 |   10.4s |    66,727 tok/s
+  331 | 0.1050 |   10.5s |    66,725 tok/s
+  332 | 0.1283 |   10.5s |    66,736 tok/s
+  333 | 0.0975 |   10.5s |    66,733 tok/s
+  334 | 0.1202 |   10.5s |    66,744 tok/s
+  335 | 0.1370 |   10.6s |    66,752 tok/s
+  336 | 0.1088 |   10.6s |    66,765 tok/s
+  337 | 0.1057 |   10.6s |    66,775 tok/s
+  338 | 0.1303 |   10.7s |    66,786 tok/s
+  339 | 0.1187 |   10.7s |    66,793 tok/s
+  340 | 0.1302 |   10.7s |    66,769 tok/s
+
+--- sample step 340 (loss 0.130) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to you
+
+  341 | 0.1183 |   10.8s |    66,718 tok/s
+  342 | 0.1012 |   10.8s |    66,666 tok/s
+  343 | 0.1087 |   10.9s |    66,615 tok/s
+  344 | 0.1247 |   10.9s |    66,613 tok/s
+  345 | 0.1180 |   10.9s |    66,615 tok/s
+  346 | 0.1183 |   11.0s |    66,626 tok/s
+  347 | 0.1099 |   11.0s |    66,631 tok/s
+  348 | 0.1255 |   11.0s |    66,644 tok/s
+  349 | 0.1014 |   11.0s |    66,653 tok/s
+  350 | 0.1220 |   11.1s |    66,664 tok/s
+  351 | 0.1212 |   11.1s |    66,674 tok/s
+  352 | 0.1157 |   11.1s |    66,687 tok/s
+  353 | 0.1087 |   11.2s |    66,696 tok/s
+  354 | 0.1261 |   11.2s |    66,706 tok/s
+  355 | 0.1041 |   11.2s |    66,708 tok/s
+  356 | 0.1049 |   11.2s |    66,716 tok/s
+  357 | 0.0982 |   11.3s |    66,720 tok/s
+  358 | 0.1291 |   11.3s |    66,730 tok/s
+  359 | 0.1183 |   11.3s |    66,728 tok/s
+  360 | 0.0919 |   11.4s |    66,736 tok/s
+
+--- sample step 360 (loss 0.092) ---
+If you have set yourself on fire, do not run. Okay?? Please? Look, D, you had two months to say to Harvard in private
+
+  361 | 0.1241 |   11.4s |    66,742 tok/s
+  362 | 0.1109 |   11.4s |    66,747 tok/s
+  363 | 0.1117 |   11.5s |    66,746 tok/s
+  364 | 0.1109 |   11.5s |    66,755 tok/s
+  365 | 0.0973 |   11.5s |    66,763 tok/s
+  366 | 0.1119 |   11.6s |    66,772 tok/s
+  367 | 0.1090 |   11.6s |    66,777 tok/s
+  368 | 0.1012 |   11.6s |    66,791 tok/s
+  369 | 0.1082 |   11.7s |    66,801 tok/s
+  370 | 0.1157 |   11.7s |    66,784 tok/s
+  371 | 0.0956 |   11.7s |    66,744 tok/s
+  372 | 0.0931 |   11.8s |    66,704 tok/s
+  373 | 0.1295 |   11.8s |    66,697 tok/s
+  374 | 0.0962 |   11.8s |    66,693 tok/s
+  375 | 0.0934 |   11.9s |    66,701 tok/s
+  376 | 0.1131 |   11.9s |    66,695 tok/s
+  377 | 0.0974 |   11.9s |    66,706 tok/s
+  378 | 0.1036 |   11.9s |    66,707 tok/s
+  379 | 0.1062 |   12.0s |    66,719 tok/s
+  380 | 0.0889 |   12.0s |    66,719 tok/s
+
+--- sample step 380 (loss 0.089) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+  381 | 0.1165 |   12.0s |    66,724 tok/s
+  382 | 0.0937 |   12.1s |    66,730 tok/s
+  383 | 0.0914 |   12.1s |    66,733 tok/s
+  384 | 0.0974 |   12.1s |    66,730 tok/s
+  385 | 0.0970 |   12.2s |    66,725 tok/s
+  386 | 0.0977 |   12.2s |    66,733 tok/s
+  387 | 0.1031 |   12.2s |    66,723 tok/s
+  388 | 0.0902 |   12.3s |    66,731 tok/s
+  389 | 0.1067 |   12.3s |    66,730 tok/s
+  390 | 0.1061 |   12.3s |    66,740 tok/s
+  391 | 0.0849 |   12.4s |    66,739 tok/s
+  392 | 0.0753 |   12.4s |    66,704 tok/s
+  393 | 0.0938 |   12.4s |    66,657 tok/s
+  394 | 0.0710 |   12.5s |    66,612 tok/s
+  395 | 0.0842 |   12.5s |    66,569 tok/s
+  396 | 0.1062 |   12.5s |    66,532 tok/s
+  397 | 0.0932 |   12.6s |    66,534 tok/s
+  398 | 0.1057 |   12.6s |    66,529 tok/s
+  399 | 0.1028 |   12.6s |    66,536 tok/s
+  400 | 0.1029 |   12.7s |    66,531 tok/s
+
+--- sample step 400 (loss 0.103) ---
+If you have set yourself on fire, do not run. Okay?? Please, DI. If youve done it, better admit it to Harvard now,
+
+  401 | 0.1085 |   12.7s |    66,528 tok/s
+  402 | 0.0896 |   12.7s |    66,533 tok/s
+  403 | 0.1015 |   12.8s |    66,530 tok/s
+  404 | 0.0971 |   12.8s |    66,538 tok/s
+  405 | 0.0947 |   12.8s |    66,537 tok/s
+  406 | 0.0823 |   12.9s |    66,545 tok/s
+  407 | 0.1185 |   12.9s |    66,543 tok/s
+  408 | 0.0967 |   12.9s |    66,552 tok/s
+  409 | 0.0942 |   13.0s |    66,554 tok/s
+  410 | 0.0966 |   13.0s |    66,565 tok/s
+  411 | 0.0980 |   13.0s |    66,568 tok/s
+  412 | 0.0993 |   13.0s |    66,577 tok/s
+  413 | 0.1031 |   13.1s |    66,575 tok/s
+  414 | 0.1140 |   13.1s |    66,580 tok/s
+  415 | 0.0912 |   13.1s |    66,579 tok/s
+  416 | 0.0767 |   13.2s |    66,586 tok/s
+  417 | 0.0884 |   13.2s |    66,581 tok/s
+  418 | 0.0976 |   13.2s |    66,587 tok/s
+  419 | 0.0937 |   13.3s |    66,589 tok/s
+  420 | 0.0756 |   13.3s |    66,597 tok/s
+
+--- sample step 420 (loss 0.076) ---
+If you have set yourself on fire, regarding out to an exciting and creative way so that industry relations,2012 information.” Annual meeting brings together cancer
+
+  421 | 0.0911 |   13.3s |    66,596 tok/s
+  422 | 0.0797 |   13.4s |    66,597 tok/s
+  423 | 0.0684 |   13.4s |    66,597 tok/s
+  424 | 0.0966 |   13.4s |    66,605 tok/s
+  425 | 0.0939 |   13.5s |    66,607 tok/s
+  426 | 0.0883 |   13.5s |    66,615 tok/s
+  427 | 0.0903 |   13.5s |    66,618 tok/s
+  428 | 0.0800 |   13.5s |    66,627 tok/s
+  429 | 0.0900 |   13.6s |    66,625 tok/s
+  430 | 0.0879 |   13.6s |    66,633 tok/s
+  431 | 0.0892 |   13.6s |    66,633 tok/s
+  432 | 0.0924 |   13.7s |    66,641 tok/s
+  433 | 0.0846 |   13.7s |    66,639 tok/s
+  434 | 0.0792 |   13.7s |    66,647 tok/s
+  435 | 0.0924 |   13.8s |    66,647 tok/s
+  436 | 0.0846 |   13.8s |    66,655 tok/s
+  437 | 0.0947 |   13.8s |    66,657 tok/s
+  438 | 0.0756 |   13.8s |    66,666 tok/s
+  439 | 0.1123 |   13.9s |    66,665 tok/s
+  440 | 0.0911 |   13.9s |    66,673 tok/s
+
+--- sample step 440 (loss 0.091) ---
+If you have set yourself on fire, regarding to Harvard had to Harvard now, "I was wrong" feelings. One of Creationists? Or are
+
+  441 | 0.0905 |   14.0s |    66,671 tok/s
+  442 | 0.0866 |   14.0s |    66,670 tok/s
+  443 | 0.0895 |   14.0s |    66,658 tok/s
+  444 | 0.0847 |   14.1s |    66,665 tok/s
+  445 | 0.0916 |   14.1s |    66,662 tok/s
+  446 | 0.1174 |   14.1s |    66,663 tok/s
+  447 | 0.0904 |   14.1s |    66,664 tok/s
+  448 | 0.0835 |   14.2s |    66,670 tok/s
+  449 | 0.0841 |   14.2s |    66,669 tok/s
+  450 | 0.0831 |   14.2s |    66,676 tok/s
+  451 | 0.0846 |   14.3s |    66,672 tok/s
+  452 | 0.0836 |   14.3s |    66,681 tok/s
+  453 | 0.0909 |   14.3s |    66,682 tok/s
+  454 | 0.0764 |   14.4s |    66,689 tok/s
+  455 | 0.0754 |   14.4s |    66,689 tok/s
+  456 | 0.0884 |   14.4s |    66,697 tok/s
+  457 | 0.0758 |   14.4s |    66,698 tok/s
+  458 | 0.0739 |   14.5s |    66,706 tok/s
+  459 | 0.0794 |   14.5s |    66,707 tok/s
+  460 | 0.0766 |   14.5s |    66,715 tok/s
+
+--- sample step 460 (loss 0.077) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+  461 | 0.0732 |   14.6s |    66,713 tok/s
+  462 | 0.0838 |   14.6s |    66,720 tok/s
+  463 | 0.0912 |   14.6s |    66,721 tok/s
+  464 | 0.1023 |   14.7s |    66,729 tok/s
+  465 | 0.0823 |   14.7s |    66,731 tok/s
+  466 | 0.0839 |   14.7s |    66,740 tok/s
+  467 | 0.0729 |   14.8s |    66,740 tok/s
+  468 | 0.0852 |   14.8s |    66,749 tok/s
+  469 | 0.1026 |   14.8s |    66,749 tok/s
+  470 | 0.0778 |   14.8s |    66,757 tok/s
+  471 | 0.0737 |   14.9s |    66,755 tok/s
+  472 | 0.0889 |   14.9s |    66,763 tok/s
+  473 | 0.0888 |   14.9s |    66,763 tok/s
+  474 | 0.0828 |   15.0s |    66,771 tok/s
+  475 | 0.0694 |   15.0s |    66,771 tok/s
+  476 | 0.0855 |   15.0s |    66,778 tok/s
+  477 | 0.0769 |   15.1s |    66,779 tok/s
+  478 | 0.0822 |   15.1s |    66,786 tok/s
+  479 | 0.0770 |   15.1s |    66,787 tok/s
+  480 | 0.0709 |   15.1s |    66,795 tok/s
+
+--- sample step 480 (loss 0.071) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to you
+
+  481 | 0.0799 |   15.2s |    66,792 tok/s
+  482 | 0.0844 |   15.2s |    66,798 tok/s
+  483 | 0.0789 |   15.3s |    66,798 tok/s
+  484 | 0.0885 |   15.3s |    66,805 tok/s
+  485 | 0.0988 |   15.3s |    66,807 tok/s
+  486 | 0.0710 |   15.3s |    66,816 tok/s
+  487 | 0.0901 |   15.4s |    66,819 tok/s
+  488 | 0.0765 |   15.4s |    66,828 tok/s
+  489 | 0.0749 |   15.4s |    66,831 tok/s
+  490 | 0.0646 |   15.5s |    66,841 tok/s
+  491 | 0.0796 |   15.5s |    66,846 tok/s
+  492 | 0.0779 |   15.5s |    66,855 tok/s
+  493 | 0.0728 |   15.6s |    66,856 tok/s
+  494 | 0.0784 |   15.6s |    66,864 tok/s
+  495 | 0.0914 |   15.6s |    66,866 tok/s
+  496 | 0.0905 |   15.6s |    66,874 tok/s
+  497 | 0.0801 |   15.7s |    66,874 tok/s
+  498 | 0.0795 |   15.7s |    66,882 tok/s
+  499 | 0.0924 |   15.7s |    66,881 tok/s
+  500 | 0.0628 |   15.8s |    66,889 tok/s
+
+--- sample step 500 (loss 0.063) ---
+If you have set yourself on fire, or a DVD of that animation, diagnosis of that industry relations, apologize, to you didnt dunnage racks
+
+  501 | 0.0955 |   15.8s |    66,892 tok/s
+  502 | 0.0767 |   15.8s |    66,898 tok/s
+  503 | 0.0776 |   15.9s |    66,902 tok/s
+  504 | 0.0810 |   15.9s |    66,909 tok/s
+  505 | 0.0917 |   15.9s |    66,909 tok/s
+  506 | 0.0711 |   16.0s |    66,914 tok/s
+  507 | 0.0836 |   16.0s |    66,915 tok/s
+  508 | 0.0861 |   16.0s |    66,920 tok/s
+  509 | 0.0755 |   16.0s |    66,916 tok/s
+  510 | 0.0841 |   16.1s |    66,915 tok/s
+  511 | 0.0985 |   16.1s |    66,906 tok/s
+  512 | 0.0690 |   16.1s |    66,905 tok/s
+  513 | 0.0722 |   16.2s |    66,899 tok/s
+  514 | 0.0878 |   16.2s |    66,899 tok/s
+  515 | 0.0664 |   16.2s |    66,896 tok/s
+  516 | 0.0705 |   16.3s |    66,899 tok/s
+  517 | 0.0661 |   16.3s |    66,902 tok/s
+  518 | 0.0706 |   16.3s |    66,910 tok/s
+  519 | 0.0782 |   16.4s |    66,913 tok/s
+  520 | 0.0795 |   16.4s |    66,920 tok/s
+
+--- sample step 520 (loss 0.080) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+  521 | 0.0741 |   16.4s |    66,920 tok/s
+  522 | 0.0814 |   16.5s |    66,925 tok/s
+  523 | 0.0771 |   16.5s |    66,925 tok/s
+  524 | 0.0896 |   16.5s |    66,933 tok/s
+  525 | 0.0846 |   16.5s |    66,936 tok/s
+  526 | 0.0829 |   16.6s |    66,945 tok/s
+  527 | 0.0829 |   16.6s |    66,951 tok/s
+  528 | 0.0741 |   16.6s |    66,959 tok/s
+  529 | 0.0732 |   16.7s |    66,963 tok/s
+  530 | 0.0714 |   16.7s |    66,972 tok/s
+  531 | 0.0783 |   16.7s |    66,975 tok/s
+  532 | 0.0851 |   16.8s |    66,982 tok/s
+  533 | 0.0771 |   16.8s |    66,985 tok/s
+  534 | 0.0726 |   16.8s |    66,993 tok/s
+  535 | 0.0938 |   16.8s |    67,000 tok/s
+  536 | 0.0680 |   16.9s |    67,009 tok/s
+  537 | 0.0764 |   16.9s |    67,013 tok/s
+  538 | 0.0756 |   16.9s |    67,021 tok/s
+  539 | 0.0666 |   17.0s |    67,026 tok/s
+  540 | 0.0757 |   17.0s |    67,035 tok/s
+
+--- sample step 540 (loss 0.076) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+  541 | 0.0790 |   17.0s |    67,041 tok/s
+  542 | 0.0817 |   17.1s |    67,047 tok/s
+  543 | 0.0723 |   17.1s |    67,047 tok/s
+  544 | 0.0772 |   17.1s |    67,055 tok/s
+  545 | 0.0755 |   17.1s |    67,060 tok/s
+  546 | 0.0705 |   17.2s |    67,069 tok/s
+  547 | 0.0683 |   17.2s |    67,075 tok/s
+  548 | 0.0838 |   17.2s |    67,083 tok/s
+  549 | 0.1008 |   17.3s |    67,087 tok/s
+  550 | 0.0728 |   17.3s |    67,095 tok/s
+  551 | 0.0738 |   17.3s |    67,096 tok/s
+  552 | 0.0783 |   17.4s |    67,104 tok/s
+  553 | 0.0799 |   17.4s |    67,101 tok/s
+  554 | 0.0651 |   17.4s |    67,077 tok/s
+  555 | 0.0814 |   17.5s |    67,054 tok/s
+  556 | 0.0888 |   17.5s |    67,033 tok/s
+  557 | 0.0812 |   17.5s |    67,002 tok/s
+  558 | 0.0986 |   17.6s |    66,992 tok/s
+  559 | 0.0578 |   17.6s |    66,996 tok/s
+  560 | 0.0777 |   17.6s |    67,003 tok/s
+
+--- sample step 560 (loss 0.078) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+  561 | 0.0709 |   17.7s |    67,008 tok/s
+  562 | 0.0641 |   17.7s |    67,014 tok/s
+  563 | 0.0723 |   17.7s |    67,015 tok/s
+  564 | 0.0786 |   17.8s |    67,023 tok/s
+  565 | 0.0771 |   17.8s |    67,028 tok/s
+  566 | 0.0772 |   17.8s |    67,034 tok/s
+  567 | 0.0849 |   17.8s |    67,037 tok/s
+  568 | 0.0844 |   17.9s |    67,044 tok/s
+  569 | 0.0744 |   17.9s |    67,045 tok/s
+  570 | 0.0792 |   17.9s |    67,052 tok/s
+  571 | 0.0721 |   18.0s |    67,056 tok/s
+  572 | 0.0813 |   18.0s |    67,064 tok/s
+  573 | 0.0717 |   18.0s |    67,070 tok/s
+  574 | 0.0745 |   18.0s |    67,077 tok/s
+  575 | 0.0726 |   18.1s |    67,082 tok/s
+  576 | 0.0759 |   18.1s |    67,088 tok/s
+  577 | 0.0617 |   18.1s |    67,091 tok/s
+  578 | 0.0689 |   18.2s |    67,097 tok/s
+  579 | 0.0749 |   18.2s |    67,100 tok/s
+  580 | 0.0748 |   18.2s |    67,105 tok/s
+
+--- sample step 580 (loss 0.075) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+  581 | 0.0833 |   18.3s |    67,110 tok/s
+  582 | 0.0743 |   18.3s |    67,115 tok/s
+  583 | 0.0774 |   18.3s |    67,118 tok/s
+  584 | 0.0616 |   18.4s |    67,124 tok/s
+  585 | 0.0711 |   18.4s |    67,126 tok/s
+  586 | 0.0612 |   18.4s |    67,133 tok/s
+  587 | 0.0575 |   18.4s |    67,136 tok/s
+  588 | 0.0602 |   18.5s |    67,141 tok/s
+  589 | 0.0814 |   18.5s |    67,142 tok/s
+  590 | 0.0748 |   18.5s |    67,145 tok/s
+  591 | 0.0756 |   18.6s |    67,141 tok/s
+  592 | 0.0748 |   18.6s |    67,143 tok/s
+  593 | 0.0735 |   18.6s |    67,144 tok/s
+  594 | 0.0798 |   18.7s |    67,145 tok/s
+  595 | 0.0727 |   18.7s |    67,144 tok/s
+  596 | 0.0696 |   18.7s |    67,147 tok/s
+  597 | 0.0704 |   18.8s |    67,143 tok/s
+  598 | 0.0604 |   18.8s |    67,149 tok/s
+  599 | 0.0675 |   18.8s |    67,150 tok/s
+  600 | 0.0666 |   18.8s |    67,157 tok/s
+
+--- sample step 600 (loss 0.067) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+  601 | 0.0696 |   18.9s |    67,162 tok/s
+  602 | 0.0624 |   18.9s |    67,167 tok/s
+  603 | 0.0573 |   18.9s |    67,167 tok/s
+  604 | 0.0701 |   19.0s |    67,173 tok/s
+  605 | 0.0696 |   19.0s |    67,177 tok/s
+  606 | 0.0727 |   19.0s |    67,185 tok/s
+  607 | 0.0582 |   19.1s |    67,189 tok/s
+  608 | 0.0640 |   19.1s |    67,195 tok/s
+  609 | 0.0664 |   19.1s |    67,195 tok/s
+  610 | 0.0608 |   19.1s |    67,201 tok/s
+  611 | 0.0685 |   19.2s |    67,205 tok/s
+  612 | 0.0814 |   19.2s |    67,213 tok/s
+  613 | 0.0548 |   19.2s |    67,218 tok/s
+  614 | 0.0753 |   19.3s |    67,226 tok/s
+  615 | 0.0728 |   19.3s |    67,230 tok/s
+  616 | 0.0818 |   19.3s |    67,236 tok/s
+  617 | 0.0660 |   19.4s |    67,242 tok/s
+  618 | 0.0712 |   19.4s |    67,249 tok/s
+  619 | 0.0750 |   19.4s |    67,254 tok/s
+  620 | 0.0679 |   19.4s |    67,260 tok/s
+
+--- sample step 620 (loss 0.068) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+  621 | 0.0621 |   19.5s |    67,262 tok/s
+  622 | 0.0755 |   19.5s |    67,261 tok/s
+  623 | 0.0676 |   19.5s |    67,262 tok/s
+  624 | 0.0778 |   19.6s |    67,266 tok/s
+  625 | 0.0697 |   19.6s |    67,268 tok/s
+  626 | 0.0730 |   19.6s |    67,272 tok/s
+  627 | 0.0826 |   19.7s |    67,273 tok/s
+  628 | 0.0707 |   19.7s |    67,278 tok/s
+  629 | 0.0679 |   19.7s |    67,275 tok/s
+  630 | 0.0762 |   19.8s |    67,249 tok/s
+  631 | 0.0692 |   19.8s |    67,224 tok/s
+  632 | 0.0626 |   19.8s |    67,199 tok/s
+  633 | 0.0688 |   19.9s |    67,192 tok/s
+  634 | 0.0807 |   19.9s |    67,193 tok/s
+  635 | 0.0620 |   19.9s |    67,199 tok/s
+  636 | 0.0696 |   20.0s |    67,201 tok/s
+  637 | 0.0679 |   20.0s |    67,205 tok/s
+  638 | 0.0677 |   20.0s |    67,209 tok/s
+  639 | 0.0641 |   20.0s |    67,216 tok/s
+  640 | 0.0640 |   20.1s |    67,219 tok/s
+
+--- sample step 640 (loss 0.064) ---
+If you have set yourself on fire, you didnt douse it out with the curb in my camera, so that information, then we have Be...
+
+  641 | 0.0763 |   20.1s |    67,222 tok/s
+  642 | 0.0627 |   20.2s |    67,224 tok/s
+  643 | 0.0839 |   20.2s |    67,222 tok/s
+  644 | 0.0719 |   20.2s |    67,226 tok/s
+  645 | 0.0778 |   20.2s |    67,229 tok/s
+  646 | 0.0556 |   20.3s |    67,234 tok/s
+  647 | 0.0743 |   20.3s |    67,238 tok/s
+  648 | 0.0707 |   20.3s |    67,244 tok/s
+  649 | 0.0708 |   20.4s |    67,245 tok/s
+  650 | 0.0731 |   20.4s |    67,250 tok/s
+  651 | 0.0645 |   20.4s |    67,248 tok/s
+  652 | 0.0561 |   20.4s |    67,253 tok/s
+  653 | 0.0608 |   20.5s |    67,255 tok/s
+  654 | 0.0751 |   20.5s |    67,244 tok/s
+  655 | 0.0731 |   20.6s |    67,218 tok/s
+  656 | 0.0631 |   20.6s |    67,197 tok/s
+  657 | 0.0740 |   20.6s |    67,175 tok/s
+  658 | 0.0797 |   20.7s |    67,178 tok/s
+  659 | 0.0682 |   20.7s |    67,177 tok/s
+  660 | 0.0718 |   20.7s |    67,183 tok/s
+
+--- sample step 660 (loss 0.072) ---
+If you have set yourself on fire, regarding to a weekend off before they head to information, apologize, and withdrawal notifications to only Dotherapy (see
+
+  661 | 0.0655 |   20.8s |    67,185 tok/s
+  662 | 0.0785 |   20.8s |    67,187 tok/s
+  663 | 0.0712 |   20.8s |    67,190 tok/s
+  664 | 0.0523 |   20.9s |    67,193 tok/s
+  665 | 0.0528 |   20.9s |    67,191 tok/s
+  666 | 0.0777 |   20.9s |    67,196 tok/s
+  667 | 0.0652 |   20.9s |    67,196 tok/s
+  668 | 0.0517 |   21.0s |    67,202 tok/s
+  669 | 0.0692 |   21.0s |    67,205 tok/s
+  670 | 0.0727 |   21.0s |    67,208 tok/s
+  671 | 0.0566 |   21.1s |    67,210 tok/s
+  672 | 0.0674 |   21.1s |    67,215 tok/s
+  673 | 0.0767 |   21.1s |    67,214 tok/s
+  674 | 0.0675 |   21.1s |    67,218 tok/s
+  675 | 0.0545 |   21.2s |    67,216 tok/s
+  676 | 0.0676 |   21.2s |    67,220 tok/s
+  677 | 0.0656 |   21.2s |    67,219 tok/s
+  678 | 0.0687 |   21.3s |    67,223 tok/s
+  679 | 0.0563 |   21.3s |    67,222 tok/s
+  680 | 0.0647 |   21.3s |    67,227 tok/s
+
+--- sample step 680 (loss 0.065) ---
+If you have set yourself on fire, regarding to Harvard in private emails, diagnosis of or incomplete. - of any information to say "I was wrong
+
+  681 | 0.0629 |   21.4s |    67,228 tok/s
+  682 | 0.0611 |   21.4s |    67,226 tok/s
+  683 | 0.0651 |   21.4s |    67,222 tok/s
+  684 | 0.0601 |   21.5s |    67,221 tok/s
+  685 | 0.0623 |   21.5s |    67,212 tok/s
+  686 | 0.0658 |   21.5s |    67,211 tok/s
+  687 | 0.0719 |   21.6s |    67,204 tok/s
+  688 | 0.0557 |   21.6s |    67,203 tok/s
+  689 | 0.0621 |   21.6s |    67,202 tok/s
+  690 | 0.0623 |   21.7s |    67,205 tok/s
+  691 | 0.0570 |   21.7s |    67,207 tok/s
+  692 | 0.0686 |   21.7s |    67,211 tok/s
+  693 | 0.0600 |   21.7s |    67,207 tok/s
+  694 | 0.0650 |   21.8s |    67,210 tok/s
+  695 | 0.0600 |   21.8s |    67,213 tok/s
+  696 | 0.0459 |   21.8s |    67,219 tok/s
+  697 | 0.0633 |   21.9s |    67,224 tok/s
+  698 | 0.0626 |   21.9s |    67,228 tok/s
+  699 | 0.0681 |   21.9s |    67,230 tok/s
+  700 | 0.0601 |   22.0s |    67,234 tok/s
+
+--- sample step 700 (loss 0.060) ---
+If you have set yourself on fire, do very well and is targeting £10m in sales in the first year. The new cheese and chocolate spread
+
+  701 | 0.0475 |   22.0s |    67,231 tok/s
+  702 | 0.0656 |   22.0s |    67,229 tok/s
+  703 | 0.0736 |   22.1s |    67,226 tok/s
+  704 | 0.0746 |   22.1s |    67,229 tok/s
+  705 | 0.0607 |   22.1s |    67,228 tok/s
+  706 | 0.0485 |   22.2s |    67,232 tok/s
+  707 | 0.0649 |   22.2s |    67,232 tok/s
+  708 | 0.0664 |   22.2s |    67,237 tok/s
+  709 | 0.0630 |   22.2s |    67,239 tok/s
+  710 | 0.0737 |   22.3s |    67,245 tok/s
+  711 | 0.0672 |   22.3s |    67,245 tok/s
+  712 | 0.0590 |   22.3s |    67,248 tok/s
+  713 | 0.0451 |   22.4s |    67,246 tok/s
+  714 | 0.0584 |   22.4s |    67,251 tok/s
+  715 | 0.0538 |   22.4s |    67,255 tok/s
+  716 | 0.0731 |   22.5s |    67,261 tok/s
+  717 | 0.0639 |   22.5s |    67,264 tok/s
+  718 | 0.0572 |   22.5s |    67,269 tok/s
+  719 | 0.0666 |   22.5s |    67,272 tok/s
+  720 | 0.0672 |   22.6s |    67,278 tok/s
+
+--- sample step 720 (loss 0.067) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+  721 | 0.0582 |   22.6s |    67,282 tok/s
+  722 | 0.0647 |   22.6s |    67,286 tok/s
+  723 | 0.0661 |   22.7s |    67,286 tok/s
+  724 | 0.0761 |   22.7s |    67,289 tok/s
+  725 | 0.0630 |   22.7s |    67,264 tok/s
+  726 | 0.0560 |   22.8s |    67,246 tok/s
+  727 | 0.0588 |   22.8s |    67,224 tok/s
+  728 | 0.0563 |   22.9s |    67,199 tok/s
+  729 | 0.0570 |   22.9s |    67,178 tok/s
+  730 | 0.0675 |   22.9s |    67,178 tok/s
+  731 | 0.0529 |   23.0s |    67,181 tok/s
+  732 | 0.0751 |   23.0s |    67,185 tok/s
+  733 | 0.0670 |   23.0s |    67,187 tok/s
+  734 | 0.0552 |   23.0s |    67,191 tok/s
+  735 | 0.0643 |   23.1s |    67,194 tok/s
+  736 | 0.0625 |   23.1s |    67,199 tok/s
+  737 | 0.0522 |   23.1s |    67,200 tok/s
+  738 | 0.0541 |   23.2s |    67,205 tok/s
+  739 | 0.0533 |   23.2s |    67,208 tok/s
+  740 | 0.0627 |   23.2s |    67,213 tok/s
+
+--- sample step 740 (loss 0.063) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+  741 | 0.0665 |   23.3s |    67,215 tok/s
+  742 | 0.0577 |   23.3s |    67,217 tok/s
+  743 | 0.0539 |   23.3s |    67,216 tok/s
+  744 | 0.0610 |   23.4s |    67,219 tok/s
+  745 | 0.0708 |   23.4s |    67,218 tok/s
+  746 | 0.0682 |   23.4s |    67,222 tok/s
+  747 | 0.0508 |   23.4s |    67,224 tok/s
+  748 | 0.0575 |   23.5s |    67,227 tok/s
+  749 | 0.0601 |   23.5s |    67,230 tok/s
+  750 | 0.0622 |   23.5s |    67,234 tok/s
+  751 | 0.0607 |   23.6s |    67,235 tok/s
+  752 | 0.0543 |   23.6s |    67,238 tok/s
+  753 | 0.0545 |   23.6s |    67,241 tok/s
+  754 | 0.0621 |   23.7s |    67,245 tok/s
+  755 | 0.0683 |   23.7s |    67,247 tok/s
+  756 | 0.0827 |   23.7s |    67,250 tok/s
+  757 | 0.0638 |   23.7s |    67,253 tok/s
+  758 | 0.0638 |   23.8s |    67,257 tok/s
+  759 | 0.0612 |   23.8s |    67,248 tok/s
+  760 | 0.0624 |   23.8s |    67,227 tok/s
+
+--- sample step 760 (loss 0.062) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+  761 | 0.0531 |   23.9s |    67,209 tok/s
+  762 | 0.0684 |   23.9s |    67,200 tok/s
+  763 | 0.0419 |   24.0s |    67,204 tok/s
+  764 | 0.0574 |   24.0s |    67,211 tok/s
+  765 | 0.0649 |   24.0s |    67,215 tok/s
+  766 | 0.0543 |   24.0s |    67,221 tok/s
+  767 | 0.0569 |   24.1s |    67,225 tok/s
+  768 | 0.0521 |   24.1s |    67,229 tok/s
+  769 | 0.0626 |   24.1s |    67,228 tok/s
+  770 | 0.0512 |   24.2s |    67,232 tok/s
+  771 | 0.0660 |   24.2s |    67,236 tok/s
+  772 | 0.0764 |   24.2s |    67,242 tok/s
+  773 | 0.0680 |   24.2s |    67,247 tok/s
+  774 | 0.0679 |   24.3s |    67,251 tok/s
+  775 | 0.0565 |   24.3s |    67,255 tok/s
+  776 | 0.0558 |   24.3s |    67,259 tok/s
+  777 | 0.0643 |   24.4s |    67,257 tok/s
+  778 | 0.0606 |   24.4s |    67,262 tok/s
+  779 | 0.0539 |   24.4s |    67,265 tok/s
+  780 | 0.0585 |   24.5s |    67,270 tok/s
+
+--- sample step 780 (loss 0.059) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+  781 | 0.0761 |   24.5s |    67,273 tok/s
+  782 | 0.0586 |   24.5s |    67,277 tok/s
+  783 | 0.0606 |   24.6s |    67,279 tok/s
+  784 | 0.0636 |   24.6s |    67,284 tok/s
+  785 | 0.0580 |   24.6s |    67,287 tok/s
+  786 | 0.0593 |   24.6s |    67,291 tok/s
+  787 | 0.0594 |   24.7s |    67,292 tok/s
+  788 | 0.0598 |   24.7s |    67,295 tok/s
+  789 | 0.0627 |   24.7s |    67,297 tok/s
+  790 | 0.0591 |   24.8s |    67,301 tok/s
+  791 | 0.0493 |   24.8s |    67,304 tok/s
+  792 | 0.0634 |   24.8s |    67,308 tok/s
+  793 | 0.0562 |   24.9s |    67,311 tok/s
+  794 | 0.0480 |   24.9s |    67,316 tok/s
+  795 | 0.0719 |   24.9s |    67,319 tok/s
+  796 | 0.0594 |   24.9s |    67,323 tok/s
+  797 | 0.0570 |   25.0s |    67,326 tok/s
+  798 | 0.0489 |   25.0s |    67,331 tok/s
+  799 | 0.0658 |   25.0s |    67,334 tok/s
+  800 | 0.0568 |   25.1s |    67,339 tok/s
+
+--- sample step 800 (loss 0.057) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+  801 | 0.0653 |   25.1s |    67,340 tok/s
+  802 | 0.0556 |   25.1s |    67,343 tok/s
+  803 | 0.0509 |   25.2s |    67,344 tok/s
+  804 | 0.0517 |   25.2s |    67,347 tok/s
+  805 | 0.0525 |   25.2s |    67,346 tok/s
+  806 | 0.0530 |   25.3s |    67,349 tok/s
+  807 | 0.0738 |   25.3s |    67,349 tok/s
+  808 | 0.0744 |   25.3s |    67,352 tok/s
+  809 | 0.0574 |   25.3s |    67,346 tok/s
+  810 | 0.0511 |   25.4s |    67,346 tok/s
+  811 | 0.0710 |   25.4s |    67,345 tok/s
+  812 | 0.0591 |   25.4s |    67,345 tok/s
+  813 | 0.0634 |   25.5s |    67,343 tok/s
+  814 | 0.0524 |   25.5s |    67,342 tok/s
+  815 | 0.0587 |   25.5s |    67,340 tok/s
+  816 | 0.0604 |   25.6s |    67,340 tok/s
+  817 | 0.0638 |   25.6s |    67,340 tok/s
+  818 | 0.0575 |   25.6s |    67,345 tok/s
+  819 | 0.0532 |   25.6s |    67,347 tok/s
+  820 | 0.0468 |   25.7s |    67,352 tok/s
+
+--- sample step 820 (loss 0.047) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+  821 | 0.0680 |   25.7s |    67,352 tok/s
+  822 | 0.0697 |   25.8s |    67,354 tok/s
+  823 | 0.0562 |   25.8s |    67,357 tok/s
+  824 | 0.0598 |   25.8s |    67,360 tok/s
+  825 | 0.0644 |   25.8s |    67,360 tok/s
+  826 | 0.0549 |   25.9s |    67,364 tok/s
+  827 | 0.0739 |   25.9s |    67,368 tok/s
+  828 | 0.0583 |   25.9s |    67,372 tok/s
+  829 | 0.0531 |   26.0s |    67,375 tok/s
+  830 | 0.0555 |   26.0s |    67,379 tok/s
+  831 | 0.0554 |   26.0s |    67,384 tok/s
+  832 | 0.0733 |   26.0s |    67,389 tok/s
+  833 | 0.0588 |   26.1s |    67,391 tok/s
+  834 | 0.0866 |   26.1s |    67,395 tok/s
+  835 | 0.0560 |   26.1s |    67,399 tok/s
+  836 | 0.0618 |   26.2s |    67,404 tok/s
+  837 | 0.0584 |   26.2s |    67,407 tok/s
+  838 | 0.0524 |   26.2s |    67,410 tok/s
+  839 | 0.0661 |   26.2s |    67,413 tok/s
+  840 | 0.0703 |   26.3s |    67,417 tok/s
+
+--- sample step 840 (loss 0.070) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+  841 | 0.0697 |   26.3s |    67,420 tok/s
+  842 | 0.0475 |   26.4s |    67,422 tok/s
+  843 | 0.0691 |   26.4s |    67,421 tok/s
+  844 | 0.0570 |   26.4s |    67,425 tok/s
+  845 | 0.0618 |   26.4s |    67,427 tok/s
+  846 | 0.0518 |   26.5s |    67,430 tok/s
+  847 | 0.0553 |   26.5s |    67,431 tok/s
+  848 | 0.0467 |   26.5s |    67,434 tok/s
+  849 | 0.0506 |   26.6s |    67,434 tok/s
+  850 | 0.0515 |   26.6s |    67,437 tok/s
+  851 | 0.0700 |   26.6s |    67,435 tok/s
+  852 | 0.0659 |   26.7s |    67,440 tok/s
+  853 | 0.0621 |   26.7s |    67,443 tok/s
+  854 | 0.0612 |   26.7s |    67,446 tok/s
+  855 | 0.0573 |   26.7s |    67,448 tok/s
+  856 | 0.0650 |   26.8s |    67,450 tok/s
+  857 | 0.0560 |   26.8s |    67,449 tok/s
+  858 | 0.0637 |   26.8s |    67,450 tok/s
+  859 | 0.0607 |   26.9s |    67,447 tok/s
+  860 | 0.0620 |   26.9s |    67,447 tok/s
+
+--- sample step 860 (loss 0.062) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+  861 | 0.0551 |   26.9s |    67,446 tok/s
+  862 | 0.0608 |   27.0s |    67,445 tok/s
+  863 | 0.0488 |   27.0s |    67,439 tok/s
+  864 | 0.0456 |   27.0s |    67,438 tok/s
+  865 | 0.0555 |   27.1s |    67,436 tok/s
+  866 | 0.0577 |   27.1s |    67,440 tok/s
+  867 | 0.0668 |   27.1s |    67,440 tok/s
+  868 | 0.0741 |   27.2s |    67,443 tok/s
+  869 | 0.0663 |   27.2s |    67,445 tok/s
+  870 | 0.0716 |   27.2s |    67,448 tok/s
+  871 | 0.0657 |   27.2s |    67,448 tok/s
+  872 | 0.0763 |   27.3s |    67,451 tok/s
+  873 | 0.0549 |   27.3s |    67,450 tok/s
+  874 | 0.0641 |   27.3s |    67,453 tok/s
+  875 | 0.0682 |   27.4s |    67,454 tok/s
+  876 | 0.0619 |   27.4s |    67,457 tok/s
+  877 | 0.0637 |   27.4s |    67,459 tok/s
+  878 | 0.0580 |   27.5s |    67,462 tok/s
+  879 | 0.0684 |   27.5s |    67,460 tok/s
+  880 | 0.0597 |   27.5s |    67,464 tok/s
+
+--- sample step 880 (loss 0.060) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+  881 | 0.0575 |   27.6s |    67,467 tok/s
+  882 | 0.0791 |   27.6s |    67,469 tok/s
+  883 | 0.0584 |   27.6s |    67,469 tok/s
+  884 | 0.0583 |   27.7s |    67,467 tok/s
+  885 | 0.0616 |   27.7s |    67,468 tok/s
+  886 | 0.0709 |   27.7s |    67,473 tok/s
+  887 | 0.0669 |   27.7s |    67,474 tok/s
+  888 | 0.0491 |   27.8s |    67,478 tok/s
+  889 | 0.0530 |   27.8s |    67,481 tok/s
+  890 | 0.0715 |   27.8s |    67,485 tok/s
+  891 | 0.0742 |   27.9s |    67,487 tok/s
+  892 | 0.0611 |   27.9s |    67,479 tok/s
+  893 | 0.0579 |   27.9s |    67,475 tok/s
+  894 | 0.0649 |   28.0s |    67,477 tok/s
+  895 | 0.0644 |   28.0s |    67,478 tok/s
+  896 | 0.0569 |   28.0s |    67,481 tok/s
+  897 | 0.0636 |   28.0s |    67,482 tok/s
+  898 | 0.0645 |   28.1s |    67,485 tok/s
+  899 | 0.0642 |   28.1s |    67,487 tok/s
+  900 | 0.0476 |   28.1s |    67,490 tok/s
+
+--- sample step 900 (loss 0.048) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+  901 | 0.0546 |   28.2s |    67,488 tok/s
+  902 | 0.0549 |   28.2s |    67,489 tok/s
+  903 | 0.0723 |   28.2s |    67,489 tok/s
+  904 | 0.0675 |   28.3s |    67,493 tok/s
+  905 | 0.0542 |   28.3s |    67,494 tok/s
+  906 | 0.0558 |   28.3s |    67,497 tok/s
+  907 | 0.0662 |   28.4s |    67,499 tok/s
+  908 | 0.0611 |   28.4s |    67,502 tok/s
+  909 | 0.0562 |   28.4s |    67,503 tok/s
+  910 | 0.0613 |   28.4s |    67,505 tok/s
+  911 | 0.0609 |   28.5s |    67,505 tok/s
+  912 | 0.0459 |   28.5s |    67,508 tok/s
+  913 | 0.0462 |   28.5s |    67,509 tok/s
+  914 | 0.0723 |   28.6s |    67,513 tok/s
+  915 | 0.0556 |   28.6s |    67,509 tok/s
+  916 | 0.0594 |   28.6s |    67,507 tok/s
+  917 | 0.0430 |   28.7s |    67,502 tok/s
+  918 | 0.0587 |   28.7s |    67,502 tok/s
+  919 | 0.0616 |   28.7s |    67,500 tok/s
+  920 | 0.0572 |   28.8s |    67,497 tok/s
+
+--- sample step 920 (loss 0.057) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+  921 | 0.0491 |   28.8s |    67,492 tok/s
+  922 | 0.0634 |   28.8s |    67,490 tok/s
+  923 | 0.0542 |   28.9s |    67,487 tok/s
+  924 | 0.0654 |   28.9s |    67,485 tok/s
+  925 | 0.0595 |   28.9s |    67,485 tok/s
+  926 | 0.0583 |   29.0s |    67,487 tok/s
+  927 | 0.0685 |   29.0s |    67,489 tok/s
+  928 | 0.0504 |   29.0s |    67,493 tok/s
+  929 | 0.0678 |   29.0s |    67,494 tok/s
+  930 | 0.0704 |   29.1s |    67,497 tok/s
+  931 | 0.0581 |   29.1s |    67,497 tok/s
+  932 | 0.0720 |   29.1s |    67,500 tok/s
+  933 | 0.0584 |   29.2s |    67,499 tok/s
+  934 | 0.0725 |   29.2s |    67,502 tok/s
+  935 | 0.0582 |   29.2s |    67,501 tok/s
+  936 | 0.0682 |   29.3s |    67,504 tok/s
+  937 | 0.0621 |   29.3s |    67,504 tok/s
+  938 | 0.0501 |   29.3s |    67,506 tok/s
+  939 | 0.0673 |   29.3s |    67,507 tok/s
+  940 | 0.0557 |   29.4s |    67,510 tok/s
+
+--- sample step 940 (loss 0.056) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+  941 | 0.0580 |   29.4s |    67,508 tok/s
+  942 | 0.0561 |   29.5s |    67,506 tok/s
+  943 | 0.0612 |   29.5s |    67,505 tok/s
+  944 | 0.0490 |   29.5s |    67,508 tok/s
+  945 | 0.0483 |   29.5s |    67,508 tok/s
+  946 | 0.0572 |   29.6s |    67,511 tok/s
+  947 | 0.0666 |   29.6s |    67,509 tok/s
+  948 | 0.0555 |   29.6s |    67,512 tok/s
+  949 | 0.0548 |   29.7s |    67,512 tok/s
+  950 | 0.0477 |   29.7s |    67,514 tok/s
+  951 | 0.0699 |   29.7s |    67,513 tok/s
+  952 | 0.0462 |   29.8s |    67,516 tok/s
+  953 | 0.0595 |   29.8s |    67,515 tok/s
+  954 | 0.0579 |   29.8s |    67,518 tok/s
+  955 | 0.0568 |   29.8s |    67,518 tok/s
+  956 | 0.0625 |   29.9s |    67,521 tok/s
+  957 | 0.0585 |   29.9s |    67,519 tok/s
+  958 | 0.0417 |   29.9s |    67,521 tok/s
+  959 | 0.0570 |   30.0s |    67,518 tok/s
+  960 | 0.0566 |   30.0s |    67,520 tok/s
+
+--- sample step 960 (loss 0.057) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+  961 | 0.0529 |   30.0s |    67,520 tok/s
+  962 | 0.0530 |   30.1s |    67,521 tok/s
+  963 | 0.0691 |   30.1s |    67,521 tok/s
+  964 | 0.0580 |   30.1s |    67,515 tok/s
+  965 | 0.0508 |   30.2s |    67,495 tok/s
+  966 | 0.0594 |   30.2s |    67,477 tok/s
+  967 | 0.0476 |   30.2s |    67,475 tok/s
+  968 | 0.0661 |   30.3s |    67,474 tok/s
+  969 | 0.0484 |   30.3s |    67,476 tok/s
+  970 | 0.0536 |   30.3s |    67,478 tok/s
+  971 | 0.0495 |   30.4s |    67,482 tok/s
+  972 | 0.0474 |   30.4s |    67,483 tok/s
+  973 | 0.0455 |   30.4s |    67,486 tok/s
+  974 | 0.0498 |   30.5s |    67,487 tok/s
+  975 | 0.0683 |   30.5s |    67,481 tok/s
+  976 | 0.0621 |   30.5s |    67,463 tok/s
+  977 | 0.0409 |   30.6s |    67,446 tok/s
+  978 | 0.0512 |   30.6s |    67,429 tok/s
+  979 | 0.0585 |   30.6s |    67,413 tok/s
+  980 | 0.0527 |   30.7s |    67,402 tok/s
+
+--- sample step 980 (loss 0.053) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+  981 | 0.0594 |   30.7s |    67,403 tok/s
+  982 | 0.0449 |   30.8s |    67,404 tok/s
+  983 | 0.0577 |   30.8s |    67,404 tok/s
+  984 | 0.0721 |   30.8s |    67,406 tok/s
+  985 | 0.0568 |   30.8s |    67,408 tok/s
+  986 | 0.0668 |   30.9s |    67,412 tok/s
+  987 | 0.0620 |   30.9s |    67,414 tok/s
+  988 | 0.0655 |   30.9s |    67,416 tok/s
+  989 | 0.0488 |   31.0s |    67,417 tok/s
+  990 | 0.0543 |   31.0s |    67,420 tok/s
+  991 | 0.0613 |   31.0s |    67,419 tok/s
+  992 | 0.0603 |   31.0s |    67,422 tok/s
+  993 | 0.0582 |   31.1s |    67,423 tok/s
+  994 | 0.0558 |   31.1s |    67,426 tok/s
+  995 | 0.0633 |   31.1s |    67,426 tok/s
+  996 | 0.0606 |   31.2s |    67,428 tok/s
+  997 | 0.0539 |   31.2s |    67,427 tok/s
+  998 | 0.0568 |   31.2s |    67,431 tok/s
+  999 | 0.0648 |   31.3s |    67,434 tok/s
+ 1000 | 0.0507 |   31.3s |    67,437 tok/s
+
+--- sample step 1000 (loss 0.051) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1001 | 0.0590 |   31.3s |    67,440 tok/s
+ 1002 | 0.0501 |   31.4s |    67,443 tok/s
+ 1003 | 0.0576 |   31.4s |    67,442 tok/s
+ 1004 | 0.0636 |   31.4s |    67,445 tok/s
+ 1005 | 0.0613 |   31.4s |    67,447 tok/s
+ 1006 | 0.0466 |   31.5s |    67,450 tok/s
+ 1007 | 0.0485 |   31.5s |    67,453 tok/s
+ 1008 | 0.0748 |   31.5s |    67,456 tok/s
+ 1009 | 0.0608 |   31.6s |    67,458 tok/s
+ 1010 | 0.0535 |   31.6s |    67,454 tok/s
+ 1011 | 0.0547 |   31.6s |    67,437 tok/s
+ 1012 | 0.0517 |   31.7s |    67,418 tok/s
+ 1013 | 0.0595 |   31.7s |    67,400 tok/s
+ 1014 | 0.0522 |   31.7s |    67,391 tok/s
+ 1015 | 0.0651 |   31.8s |    67,389 tok/s
+ 1016 | 0.0482 |   31.8s |    67,388 tok/s
+ 1017 | 0.0539 |   31.8s |    67,391 tok/s
+ 1018 | 0.0584 |   31.9s |    67,393 tok/s
+ 1019 | 0.0496 |   31.9s |    67,396 tok/s
+ 1020 | 0.0557 |   31.9s |    67,397 tok/s
+
+--- sample step 1020 (loss 0.056) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1021 | 0.0677 |   32.0s |    67,398 tok/s
+ 1022 | 0.0600 |   32.0s |    67,401 tok/s
+ 1023 | 0.0632 |   32.0s |    67,402 tok/s
+ 1024 | 0.0443 |   32.1s |    67,405 tok/s
+ 1025 | 0.0407 |   32.1s |    67,406 tok/s
+ 1026 | 0.0462 |   32.1s |    67,409 tok/s
+ 1027 | 0.0509 |   32.2s |    67,406 tok/s
+ 1028 | 0.0418 |   32.2s |    67,408 tok/s
+ 1029 | 0.0541 |   32.2s |    67,405 tok/s
+ 1030 | 0.0576 |   32.2s |    67,408 tok/s
+ 1031 | 0.0519 |   32.3s |    67,407 tok/s
+ 1032 | 0.0521 |   32.3s |    67,409 tok/s
+ 1033 | 0.0563 |   32.3s |    67,409 tok/s
+ 1034 | 0.0635 |   32.4s |    67,411 tok/s
+ 1035 | 0.0695 |   32.4s |    67,413 tok/s
+ 1036 | 0.0678 |   32.4s |    67,415 tok/s
+ 1037 | 0.0464 |   32.5s |    67,415 tok/s
+ 1038 | 0.0539 |   32.5s |    67,410 tok/s
+ 1039 | 0.0368 |   32.5s |    67,391 tok/s
+ 1040 | 0.0513 |   32.6s |    67,376 tok/s
+
+--- sample step 1040 (loss 0.051) ---
+If you have set yourself on fire, regarding to Harvard in a accountability.atitis of Creationists? Or are you hiding something? Or is it both
+
+ 1041 | 0.0521 |   32.6s |    67,359 tok/s
+ 1042 | 0.0712 |   32.7s |    67,344 tok/s
+ 1043 | 0.0647 |   32.7s |    67,331 tok/s
+ 1044 | 0.0476 |   32.7s |    67,331 tok/s
+ 1045 | 0.0589 |   32.8s |    67,331 tok/s
+ 1046 | 0.0563 |   32.8s |    67,332 tok/s
+ 1047 | 0.0519 |   32.8s |    67,331 tok/s
+ 1048 | 0.0505 |   32.9s |    67,332 tok/s
+ 1049 | 0.0646 |   32.9s |    67,330 tok/s
+ 1050 | 0.0597 |   32.9s |    67,333 tok/s
+ 1051 | 0.0515 |   32.9s |    67,332 tok/s
+ 1052 | 0.0526 |   33.0s |    67,335 tok/s
+ 1053 | 0.0618 |   33.0s |    67,335 tok/s
+ 1054 | 0.0554 |   33.0s |    67,339 tok/s
+ 1055 | 0.0618 |   33.1s |    67,338 tok/s
+ 1056 | 0.0547 |   33.1s |    67,340 tok/s
+ 1057 | 0.0500 |   33.1s |    67,340 tok/s
+ 1058 | 0.0512 |   33.2s |    67,343 tok/s
+ 1059 | 0.0590 |   33.2s |    67,341 tok/s
+ 1060 | 0.0568 |   33.2s |    67,346 tok/s
+
+--- sample step 1060 (loss 0.057) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1061 | 0.0617 |   33.3s |    67,345 tok/s
+ 1062 | 0.0545 |   33.3s |    67,346 tok/s
+ 1063 | 0.0535 |   33.3s |    67,346 tok/s
+ 1064 | 0.0508 |   33.3s |    67,349 tok/s
+ 1065 | 0.0458 |   33.4s |    67,347 tok/s
+ 1066 | 0.0548 |   33.4s |    67,350 tok/s
+ 1067 | 0.0538 |   33.4s |    67,350 tok/s
+ 1068 | 0.0624 |   33.5s |    67,353 tok/s
+ 1069 | 0.0686 |   33.5s |    67,354 tok/s
+ 1070 | 0.0621 |   33.5s |    67,358 tok/s
+ 1071 | 0.0558 |   33.6s |    67,360 tok/s
+ 1072 | 0.0464 |   33.6s |    67,363 tok/s
+ 1073 | 0.0612 |   33.6s |    67,365 tok/s
+ 1074 | 0.0384 |   33.6s |    67,367 tok/s
+ 1075 | 0.0512 |   33.7s |    67,369 tok/s
+ 1076 | 0.0590 |   33.7s |    67,373 tok/s
+ 1077 | 0.0580 |   33.7s |    67,365 tok/s
+ 1078 | 0.0605 |   33.8s |    67,351 tok/s
+ 1079 | 0.0628 |   33.8s |    67,336 tok/s
+ 1080 | 0.0409 |   33.8s |    67,322 tok/s
+
+--- sample step 1080 (loss 0.041) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1081 | 0.0533 |   33.9s |    67,322 tok/s
+ 1082 | 0.0565 |   33.9s |    67,323 tok/s
+ 1083 | 0.0469 |   34.0s |    67,325 tok/s
+ 1084 | 0.0547 |   34.0s |    67,328 tok/s
+ 1085 | 0.0649 |   34.0s |    67,329 tok/s
+ 1086 | 0.0671 |   34.0s |    67,333 tok/s
+ 1087 | 0.0535 |   34.1s |    67,335 tok/s
+ 1088 | 0.0519 |   34.1s |    67,338 tok/s
+ 1089 | 0.0563 |   34.1s |    67,340 tok/s
+ 1090 | 0.0500 |   34.2s |    67,344 tok/s
+ 1091 | 0.0427 |   34.2s |    67,347 tok/s
+ 1092 | 0.0654 |   34.2s |    67,350 tok/s
+ 1093 | 0.0487 |   34.2s |    67,352 tok/s
+ 1094 | 0.0687 |   34.3s |    67,355 tok/s
+ 1095 | 0.0582 |   34.3s |    67,358 tok/s
+ 1096 | 0.0522 |   34.3s |    67,362 tok/s
+ 1097 | 0.0554 |   34.4s |    67,364 tok/s
+ 1098 | 0.0421 |   34.4s |    67,368 tok/s
+ 1099 | 0.0528 |   34.4s |    67,371 tok/s
+ 1100 | 0.0471 |   34.4s |    67,376 tok/s
+
+--- sample step 1100 (loss 0.047) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1101 | 0.0569 |   34.5s |    67,378 tok/s
+ 1102 | 0.0479 |   34.5s |    67,380 tok/s
+ 1103 | 0.0538 |   34.6s |    67,381 tok/s
+ 1104 | 0.0623 |   34.6s |    67,385 tok/s
+ 1105 | 0.0532 |   34.6s |    67,386 tok/s
+ 1106 | 0.0673 |   34.6s |    67,389 tok/s
+ 1107 | 0.0704 |   34.7s |    67,391 tok/s
+ 1108 | 0.0506 |   34.7s |    67,394 tok/s
+ 1109 | 0.0675 |   34.7s |    67,396 tok/s
+ 1110 | 0.0570 |   34.8s |    67,400 tok/s
+ 1111 | 0.0539 |   34.8s |    67,400 tok/s
+ 1112 | 0.0517 |   34.8s |    67,404 tok/s
+ 1113 | 0.0657 |   34.8s |    67,405 tok/s
+ 1114 | 0.0512 |   34.9s |    67,410 tok/s
+ 1115 | 0.0487 |   34.9s |    67,413 tok/s
+ 1116 | 0.0447 |   34.9s |    67,416 tok/s
+ 1117 | 0.0579 |   35.0s |    67,418 tok/s
+ 1118 | 0.0756 |   35.0s |    67,422 tok/s
+ 1119 | 0.0483 |   35.0s |    67,425 tok/s
+ 1120 | 0.0588 |   35.0s |    67,429 tok/s
+
+--- sample step 1120 (loss 0.059) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1121 | 0.0501 |   35.1s |    67,431 tok/s
+ 1122 | 0.0564 |   35.1s |    67,433 tok/s
+ 1123 | 0.0447 |   35.2s |    67,433 tok/s
+ 1124 | 0.0586 |   35.2s |    67,436 tok/s
+ 1125 | 0.0502 |   35.2s |    67,429 tok/s
+ 1126 | 0.0530 |   35.3s |    67,415 tok/s
+ 1127 | 0.0466 |   35.3s |    67,414 tok/s
+ 1128 | 0.0760 |   35.3s |    67,410 tok/s
+ 1129 | 0.0550 |   35.3s |    67,409 tok/s
+ 1130 | 0.0512 |   35.4s |    67,405 tok/s
+ 1131 | 0.0580 |   35.4s |    67,405 tok/s
+ 1132 | 0.0422 |   35.4s |    67,403 tok/s
+ 1133 | 0.0451 |   35.5s |    67,402 tok/s
+ 1134 | 0.0649 |   35.5s |    67,400 tok/s
+ 1135 | 0.0418 |   35.5s |    67,399 tok/s
+ 1136 | 0.0424 |   35.6s |    67,395 tok/s
+ 1137 | 0.0613 |   35.6s |    67,397 tok/s
+ 1138 | 0.0599 |   35.6s |    67,396 tok/s
+ 1139 | 0.0523 |   35.7s |    67,399 tok/s
+ 1140 | 0.0597 |   35.7s |    67,401 tok/s
+
+--- sample step 1140 (loss 0.060) ---
+If you have set yourself on fire, regarding out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not
+
+ 1141 | 0.0550 |   35.7s |    67,401 tok/s
+ 1142 | 0.0506 |   35.8s |    67,403 tok/s
+ 1143 | 0.0525 |   35.8s |    67,402 tok/s
+ 1144 | 0.0542 |   35.8s |    67,405 tok/s
+ 1145 | 0.0559 |   35.9s |    67,407 tok/s
+ 1146 | 0.0617 |   35.9s |    67,410 tok/s
+ 1147 | 0.0536 |   35.9s |    67,412 tok/s
+ 1148 | 0.0555 |   35.9s |    67,414 tok/s
+ 1149 | 0.0768 |   36.0s |    67,415 tok/s
+ 1150 | 0.0384 |   36.0s |    67,419 tok/s
+ 1151 | 0.0564 |   36.0s |    67,420 tok/s
+ 1152 | 0.0711 |   36.1s |    67,423 tok/s
+ 1153 | 0.0519 |   36.1s |    67,425 tok/s
+ 1154 | 0.0659 |   36.1s |    67,429 tok/s
+ 1155 | 0.0575 |   36.1s |    67,431 tok/s
+ 1156 | 0.0593 |   36.2s |    67,434 tok/s
+ 1157 | 0.0492 |   36.2s |    67,437 tok/s
+ 1158 | 0.0638 |   36.2s |    67,441 tok/s
+ 1159 | 0.0378 |   36.3s |    67,443 tok/s
+ 1160 | 0.0472 |   36.3s |    67,447 tok/s
+
+--- sample step 1160 (loss 0.047) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard
+
+ 1161 | 0.0513 |   36.3s |    67,449 tok/s
+ 1162 | 0.0571 |   36.4s |    67,452 tok/s
+ 1163 | 0.0466 |   36.4s |    67,453 tok/s
+ 1164 | 0.0716 |   36.4s |    67,456 tok/s
+ 1165 | 0.0506 |   36.5s |    67,456 tok/s
+ 1166 | 0.0508 |   36.5s |    67,459 tok/s
+ 1167 | 0.0620 |   36.5s |    67,460 tok/s
+ 1168 | 0.0609 |   36.5s |    67,463 tok/s
+ 1169 | 0.0511 |   36.6s |    67,462 tok/s
+ 1170 | 0.0536 |   36.6s |    67,464 tok/s
+ 1171 | 0.0654 |   36.6s |    67,465 tok/s
+ 1172 | 0.0384 |   36.7s |    67,468 tok/s
+ 1173 | 0.0537 |   36.7s |    67,471 tok/s
+ 1174 | 0.0483 |   36.7s |    67,474 tok/s
+ 1175 | 0.0626 |   36.8s |    67,468 tok/s
+ 1176 | 0.0429 |   36.8s |    67,456 tok/s
+ 1177 | 0.0464 |   36.8s |    67,443 tok/s
+ 1178 | 0.0561 |   36.9s |    67,430 tok/s
+ 1179 | 0.0691 |   36.9s |    67,417 tok/s
+ 1180 | 0.0459 |   36.9s |    67,412 tok/s
+
+--- sample step 1180 (loss 0.046) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1181 | 0.0483 |   37.0s |    67,414 tok/s
+ 1182 | 0.0496 |   37.0s |    67,416 tok/s
+ 1183 | 0.0566 |   37.0s |    67,417 tok/s
+ 1184 | 0.0512 |   37.1s |    67,420 tok/s
+ 1185 | 0.0654 |   37.1s |    67,422 tok/s
+ 1186 | 0.0441 |   37.1s |    67,425 tok/s
+ 1187 | 0.0412 |   37.2s |    67,427 tok/s
+ 1188 | 0.0545 |   37.2s |    67,429 tok/s
+ 1189 | 0.0686 |   37.2s |    67,429 tok/s
+ 1190 | 0.0474 |   37.2s |    67,432 tok/s
+ 1191 | 0.0514 |   37.3s |    67,434 tok/s
+ 1192 | 0.0546 |   37.3s |    67,438 tok/s
+ 1193 | 0.0539 |   37.3s |    67,440 tok/s
+ 1194 | 0.0551 |   37.4s |    67,443 tok/s
+ 1195 | 0.0701 |   37.4s |    67,446 tok/s
+ 1196 | 0.0505 |   37.4s |    67,450 tok/s
+ 1197 | 0.0581 |   37.4s |    67,452 tok/s
+ 1198 | 0.0622 |   37.5s |    67,455 tok/s
+ 1199 | 0.0536 |   37.5s |    67,458 tok/s
+ 1200 | 0.0592 |   37.5s |    67,460 tok/s
+
+--- sample step 1200 (loss 0.059) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1201 | 0.0386 |   37.6s |    67,462 tok/s
+ 1202 | 0.0535 |   37.6s |    67,463 tok/s
+ 1203 | 0.0454 |   37.6s |    67,465 tok/s
+ 1204 | 0.0681 |   37.7s |    67,468 tok/s
+ 1205 | 0.0564 |   37.7s |    67,469 tok/s
+ 1206 | 0.0631 |   37.7s |    67,471 tok/s
+ 1207 | 0.0525 |   37.8s |    67,472 tok/s
+ 1208 | 0.0447 |   37.8s |    67,475 tok/s
+ 1209 | 0.0447 |   37.8s |    67,476 tok/s
+ 1210 | 0.0536 |   37.8s |    67,478 tok/s
+ 1211 | 0.0606 |   37.9s |    67,478 tok/s
+ 1212 | 0.0600 |   37.9s |    67,480 tok/s
+ 1213 | 0.0510 |   37.9s |    67,481 tok/s
+ 1214 | 0.0453 |   38.0s |    67,484 tok/s
+ 1215 | 0.0590 |   38.0s |    67,486 tok/s
+ 1216 | 0.0530 |   38.0s |    67,487 tok/s
+ 1217 | 0.0696 |   38.1s |    67,485 tok/s
+ 1218 | 0.0476 |   38.1s |    67,484 tok/s
+ 1219 | 0.0529 |   38.1s |    67,483 tok/s
+ 1220 | 0.0656 |   38.1s |    67,483 tok/s
+
+--- sample step 1220 (loss 0.066) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1221 | 0.0552 |   38.2s |    67,482 tok/s
+ 1222 | 0.0560 |   38.2s |    67,480 tok/s
+ 1223 | 0.0591 |   38.3s |    67,476 tok/s
+ 1224 | 0.0589 |   38.3s |    67,478 tok/s
+ 1225 | 0.0496 |   38.3s |    67,479 tok/s
+ 1226 | 0.0438 |   38.3s |    67,483 tok/s
+ 1227 | 0.0599 |   38.4s |    67,485 tok/s
+ 1228 | 0.0543 |   38.4s |    67,488 tok/s
+ 1229 | 0.0598 |   38.4s |    67,489 tok/s
+ 1230 | 0.0502 |   38.5s |    67,492 tok/s
+ 1231 | 0.0648 |   38.5s |    67,492 tok/s
+ 1232 | 0.0535 |   38.5s |    67,494 tok/s
+ 1233 | 0.0581 |   38.6s |    67,496 tok/s
+ 1234 | 0.0641 |   38.6s |    67,500 tok/s
+ 1235 | 0.0582 |   38.6s |    67,502 tok/s
+ 1236 | 0.0426 |   38.6s |    67,505 tok/s
+ 1237 | 0.0450 |   38.7s |    67,505 tok/s
+ 1238 | 0.0445 |   38.7s |    67,508 tok/s
+ 1239 | 0.0505 |   38.7s |    67,510 tok/s
+ 1240 | 0.0462 |   38.8s |    67,513 tok/s
+
+--- sample step 1240 (loss 0.046) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1241 | 0.0540 |   38.8s |    67,515 tok/s
+ 1242 | 0.0441 |   38.8s |    67,514 tok/s
+ 1243 | 0.0687 |   38.9s |    67,516 tok/s
+ 1244 | 0.0564 |   38.9s |    67,518 tok/s
+ 1245 | 0.0561 |   38.9s |    67,520 tok/s
+ 1246 | 0.0525 |   38.9s |    67,523 tok/s
+ 1247 | 0.0584 |   39.0s |    67,525 tok/s
+ 1248 | 0.0471 |   39.0s |    67,527 tok/s
+ 1249 | 0.0526 |   39.0s |    67,526 tok/s
+ 1250 | 0.0502 |   39.1s |    67,527 tok/s
+ 1251 | 0.0573 |   39.1s |    67,527 tok/s
+ 1252 | 0.0680 |   39.1s |    67,525 tok/s
+ 1253 | 0.0655 |   39.2s |    67,524 tok/s
+ 1254 | 0.0535 |   39.2s |    67,522 tok/s
+ 1255 | 0.0447 |   39.2s |    67,518 tok/s
+ 1256 | 0.0424 |   39.3s |    67,518 tok/s
+ 1257 | 0.0539 |   39.3s |    67,514 tok/s
+ 1258 | 0.0556 |   39.3s |    67,514 tok/s
+ 1259 | 0.0509 |   39.3s |    67,511 tok/s
+ 1260 | 0.0509 |   39.4s |    67,511 tok/s
+
+--- sample step 1260 (loss 0.051) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1261 | 0.0518 |   39.4s |    67,498 tok/s
+ 1262 | 0.0605 |   39.5s |    67,483 tok/s
+ 1263 | 0.0539 |   39.5s |    67,468 tok/s
+ 1264 | 0.0361 |   39.6s |    67,452 tok/s
+ 1265 | 0.0462 |   39.6s |    67,445 tok/s
+ 1266 | 0.0624 |   39.6s |    67,443 tok/s
+ 1267 | 0.0396 |   39.6s |    67,444 tok/s
+ 1268 | 0.0605 |   39.7s |    67,442 tok/s
+ 1269 | 0.0490 |   39.7s |    67,443 tok/s
+ 1270 | 0.0461 |   39.7s |    67,443 tok/s
+ 1271 | 0.0467 |   39.8s |    67,445 tok/s
+ 1272 | 0.0698 |   39.8s |    67,446 tok/s
+ 1273 | 0.0537 |   39.8s |    67,444 tok/s
+ 1274 | 0.0550 |   39.9s |    67,442 tok/s
+ 1275 | 0.0479 |   39.9s |    67,441 tok/s
+ 1276 | 0.0544 |   39.9s |    67,440 tok/s
+ 1277 | 0.0419 |   40.0s |    67,439 tok/s
+ 1278 | 0.0534 |   40.0s |    67,436 tok/s
+ 1279 | 0.0548 |   40.0s |    67,437 tok/s
+ 1280 | 0.0408 |   40.1s |    67,434 tok/s
+
+--- sample step 1280 (loss 0.041) ---
+If you have set yourself on fire, aI was wrong. Ai of not suitable utensils such as a tissue, or you didnt dunnage racks
+
+ 1281 | 0.0538 |   40.1s |    67,432 tok/s
+ 1282 | 0.0534 |   40.1s |    67,434 tok/s
+ 1283 | 0.0567 |   40.2s |    67,431 tok/s
+ 1284 | 0.0393 |   40.2s |    67,432 tok/s
+ 1285 | 0.0409 |   40.2s |    67,431 tok/s
+ 1286 | 0.0397 |   40.3s |    67,430 tok/s
+ 1287 | 0.0528 |   40.3s |    67,428 tok/s
+ 1288 | 0.0529 |   40.3s |    67,428 tok/s
+ 1289 | 0.0586 |   40.4s |    67,420 tok/s
+ 1290 | 0.0488 |   40.4s |    67,407 tok/s
+ 1291 | 0.0696 |   40.4s |    67,393 tok/s
+ 1292 | 0.0522 |   40.5s |    67,377 tok/s
+ 1293 | 0.0532 |   40.5s |    67,367 tok/s
+ 1294 | 0.0504 |   40.5s |    67,360 tok/s
+ 1295 | 0.0414 |   40.6s |    67,354 tok/s
+ 1296 | 0.0542 |   40.6s |    67,346 tok/s
+ 1297 | 0.0499 |   40.6s |    67,340 tok/s
+ 1298 | 0.0476 |   40.7s |    67,334 tok/s
+ 1299 | 0.0583 |   40.7s |    67,325 tok/s
+ 1300 | 0.0567 |   40.7s |    67,320 tok/s
+
+--- sample step 1300 (loss 0.057) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1301 | 0.0549 |   40.8s |    67,314 tok/s
+ 1302 | 0.0632 |   40.8s |    67,309 tok/s
+ 1303 | 0.0500 |   40.9s |    67,303 tok/s
+ 1304 | 0.0506 |   40.9s |    67,302 tok/s
+ 1305 | 0.0482 |   40.9s |    67,295 tok/s
+ 1306 | 0.0445 |   41.0s |    67,288 tok/s
+ 1307 | 0.0593 |   41.0s |    67,284 tok/s
+ 1308 | 0.0642 |   41.0s |    67,279 tok/s
+ 1309 | 0.0537 |   41.1s |    67,278 tok/s
+ 1310 | 0.0461 |   41.1s |    67,277 tok/s
+ 1311 | 0.0613 |   41.1s |    67,276 tok/s
+ 1312 | 0.0620 |   41.2s |    67,275 tok/s
+ 1313 | 0.0410 |   41.2s |    67,272 tok/s
+ 1314 | 0.0593 |   41.2s |    67,266 tok/s
+ 1315 | 0.0586 |   41.3s |    67,250 tok/s
+ 1316 | 0.0529 |   41.3s |    67,235 tok/s
+ 1317 | 0.0703 |   41.3s |    67,220 tok/s
+ 1318 | 0.0561 |   41.4s |    67,209 tok/s
+ 1319 | 0.0567 |   41.4s |    67,206 tok/s
+ 1320 | 0.0577 |   41.4s |    67,199 tok/s
+
+--- sample step 1320 (loss 0.058) ---
+If you have set yourself on fire, or a bucket of three teams ranked teams that people beyondrites that people DON’T SHARE. Is it safe to
+
+ 1321 | 0.0399 |   41.5s |    67,199 tok/s
+ 1322 | 0.0572 |   41.5s |    67,194 tok/s
+ 1323 | 0.0559 |   41.6s |    67,189 tok/s
+ 1324 | 0.0632 |   41.6s |    67,189 tok/s
+ 1325 | 0.0616 |   41.6s |    67,181 tok/s
+ 1326 | 0.0445 |   41.7s |    67,183 tok/s
+ 1327 | 0.0613 |   41.7s |    67,184 tok/s
+ 1328 | 0.0618 |   41.7s |    67,186 tok/s
+ 1329 | 0.0573 |   41.7s |    67,185 tok/s
+ 1330 | 0.0567 |   41.8s |    67,188 tok/s
+ 1331 | 0.0462 |   41.8s |    67,188 tok/s
+ 1332 | 0.0529 |   41.8s |    67,189 tok/s
+ 1333 | 0.0522 |   41.9s |    67,186 tok/s
+ 1334 | 0.0472 |   41.9s |    67,186 tok/s
+ 1335 | 0.0418 |   41.9s |    67,186 tok/s
+ 1336 | 0.0464 |   42.0s |    67,181 tok/s
+ 1337 | 0.0432 |   42.0s |    67,181 tok/s
+ 1338 | 0.0670 |   42.0s |    67,178 tok/s
+ 1339 | 0.0533 |   42.1s |    67,178 tok/s
+ 1340 | 0.0475 |   42.1s |    67,178 tok/s
+
+--- sample step 1340 (loss 0.047) ---
+If you have set yourself on fire, or it finds in the kidneys, diagnosis of two months, and Wake Last year, said,000 tonnes in
+
+ 1341 | 0.0441 |   42.1s |    67,178 tok/s
+ 1342 | 0.0512 |   42.2s |    67,180 tok/s
+ 1343 | 0.0420 |   42.2s |    67,170 tok/s
+ 1344 | 0.0723 |   42.2s |    67,159 tok/s
+ 1345 | 0.0577 |   42.3s |    67,145 tok/s
+ 1346 | 0.0598 |   42.3s |    67,129 tok/s
+ 1347 | 0.0497 |   42.3s |    67,127 tok/s
+ 1348 | 0.0511 |   42.4s |    67,126 tok/s
+ 1349 | 0.0565 |   42.4s |    67,128 tok/s
+ 1350 | 0.0497 |   42.4s |    67,126 tok/s
+ 1351 | 0.0591 |   42.5s |    67,128 tok/s
+ 1352 | 0.0616 |   42.5s |    67,127 tok/s
+ 1353 | 0.0625 |   42.5s |    67,128 tok/s
+ 1354 | 0.0438 |   42.6s |    67,126 tok/s
+ 1355 | 0.0604 |   42.6s |    67,125 tok/s
+ 1356 | 0.0688 |   42.6s |    67,124 tok/s
+ 1357 | 0.0471 |   42.7s |    67,124 tok/s
+ 1358 | 0.0426 |   42.7s |    67,125 tok/s
+ 1359 | 0.0511 |   42.7s |    67,125 tok/s
+ 1360 | 0.0505 |   42.7s |    67,125 tok/s
+
+--- sample step 1360 (loss 0.051) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+ 1361 | 0.0371 |   42.8s |    67,127 tok/s
+ 1362 | 0.0509 |   42.8s |    67,128 tok/s
+ 1363 | 0.0525 |   42.9s |    67,129 tok/s
+ 1364 | 0.0551 |   42.9s |    67,131 tok/s
+ 1365 | 0.0429 |   42.9s |    67,130 tok/s
+ 1366 | 0.0421 |   42.9s |    67,132 tok/s
+ 1367 | 0.0560 |   43.0s |    67,132 tok/s
+ 1368 | 0.0542 |   43.0s |    67,135 tok/s
+ 1369 | 0.0540 |   43.0s |    67,134 tok/s
+ 1370 | 0.0580 |   43.1s |    67,131 tok/s
+ 1371 | 0.0572 |   43.1s |    67,120 tok/s
+ 1372 | 0.0487 |   43.1s |    67,111 tok/s
+ 1373 | 0.0625 |   43.2s |    67,101 tok/s
+ 1374 | 0.0567 |   43.2s |    67,089 tok/s
+ 1375 | 0.0454 |   43.2s |    67,082 tok/s
+ 1376 | 0.0584 |   43.3s |    67,081 tok/s
+ 1377 | 0.0616 |   43.3s |    67,081 tok/s
+ 1378 | 0.0556 |   43.3s |    67,082 tok/s
+ 1379 | 0.0621 |   43.4s |    67,082 tok/s
+ 1380 | 0.0391 |   43.4s |    67,083 tok/s
+
+--- sample step 1380 (loss 0.039) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1381 | 0.0483 |   43.4s |    67,086 tok/s
+ 1382 | 0.0593 |   43.5s |    67,087 tok/s
+ 1383 | 0.0467 |   43.5s |    67,086 tok/s
+ 1384 | 0.0502 |   43.5s |    67,088 tok/s
+ 1385 | 0.0450 |   43.6s |    67,087 tok/s
+ 1386 | 0.0578 |   43.6s |    67,090 tok/s
+ 1387 | 0.0634 |   43.6s |    67,090 tok/s
+ 1388 | 0.0472 |   43.7s |    67,092 tok/s
+ 1389 | 0.0542 |   43.7s |    67,092 tok/s
+ 1390 | 0.0494 |   43.7s |    67,094 tok/s
+ 1391 | 0.0531 |   43.7s |    67,093 tok/s
+ 1392 | 0.0646 |   43.8s |    67,096 tok/s
+ 1393 | 0.0440 |   43.8s |    67,096 tok/s
+ 1394 | 0.0543 |   43.8s |    67,098 tok/s
+ 1395 | 0.0559 |   43.9s |    67,099 tok/s
+ 1396 | 0.0365 |   43.9s |    67,102 tok/s
+ 1397 | 0.0640 |   43.9s |    67,101 tok/s
+ 1398 | 0.0495 |   44.0s |    67,104 tok/s
+ 1399 | 0.0535 |   44.0s |    67,104 tok/s
+ 1400 | 0.0478 |   44.0s |    67,107 tok/s
+
+--- sample step 1400 (loss 0.048) ---
+If you have set yourself on fire, regarding out of proportion due to his decision to remain silent... But what if we find more videos of more DI
+
+ 1401 | 0.0535 |   44.1s |    67,106 tok/s
+ 1402 | 0.0576 |   44.1s |    67,106 tok/s
+ 1403 | 0.0604 |   44.1s |    67,105 tok/s
+ 1404 | 0.0656 |   44.2s |    67,108 tok/s
+ 1405 | 0.0579 |   44.2s |    67,109 tok/s
+ 1406 | 0.0536 |   44.2s |    67,112 tok/s
+ 1407 | 0.0574 |   44.2s |    67,112 tok/s
+ 1408 | 0.0593 |   44.3s |    67,113 tok/s
+ 1409 | 0.0663 |   44.3s |    67,113 tok/s
+ 1410 | 0.0555 |   44.3s |    67,115 tok/s
+ 1411 | 0.0568 |   44.4s |    67,113 tok/s
+ 1412 | 0.0499 |   44.4s |    67,115 tok/s
+ 1413 | 0.0521 |   44.4s |    67,115 tok/s
+ 1414 | 0.0426 |   44.5s |    67,113 tok/s
+ 1415 | 0.0485 |   44.5s |    67,105 tok/s
+ 1416 | 0.0448 |   44.5s |    67,105 tok/s
+ 1417 | 0.0566 |   44.6s |    67,105 tok/s
+ 1418 | 0.0542 |   44.6s |    67,107 tok/s
+ 1419 | 0.0493 |   44.6s |    67,106 tok/s
+ 1420 | 0.0524 |   44.6s |    67,108 tok/s
+
+--- sample step 1420 (loss 0.052) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1421 | 0.0599 |   44.7s |    67,108 tok/s
+ 1422 | 0.0463 |   44.7s |    67,108 tok/s
+ 1423 | 0.0568 |   44.8s |    67,109 tok/s
+ 1424 | 0.0634 |   44.8s |    67,111 tok/s
+ 1425 | 0.0508 |   44.8s |    67,111 tok/s
+ 1426 | 0.0526 |   44.8s |    67,113 tok/s
+ 1427 | 0.0563 |   44.9s |    67,113 tok/s
+ 1428 | 0.0582 |   44.9s |    67,116 tok/s
+ 1429 | 0.0435 |   44.9s |    67,115 tok/s
+ 1430 | 0.0561 |   45.0s |    67,118 tok/s
+ 1431 | 0.0583 |   45.0s |    67,119 tok/s
+ 1432 | 0.0704 |   45.0s |    67,122 tok/s
+ 1433 | 0.0648 |   45.0s |    67,121 tok/s
+ 1434 | 0.0637 |   45.1s |    67,124 tok/s
+ 1435 | 0.0504 |   45.1s |    67,125 tok/s
+ 1436 | 0.0640 |   45.1s |    67,128 tok/s
+ 1437 | 0.0510 |   45.2s |    67,128 tok/s
+ 1438 | 0.0532 |   45.2s |    67,131 tok/s
+ 1439 | 0.0574 |   45.2s |    67,131 tok/s
+ 1440 | 0.0683 |   45.3s |    67,134 tok/s
+
+--- sample step 1440 (loss 0.068) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1441 | 0.0537 |   45.3s |    67,134 tok/s
+ 1442 | 0.0588 |   45.3s |    67,133 tok/s
+ 1443 | 0.0764 |   45.4s |    67,130 tok/s
+ 1444 | 0.0593 |   45.4s |    67,132 tok/s
+ 1445 | 0.0518 |   45.4s |    67,131 tok/s
+ 1446 | 0.0711 |   45.5s |    67,132 tok/s
+ 1447 | 0.0693 |   45.5s |    67,132 tok/s
+ 1448 | 0.0486 |   45.5s |    67,132 tok/s
+ 1449 | 0.0574 |   45.6s |    67,128 tok/s
+ 1450 | 0.0570 |   45.6s |    67,128 tok/s
+ 1451 | 0.0440 |   45.6s |    67,125 tok/s
+ 1452 | 0.0477 |   45.6s |    67,125 tok/s
+ 1453 | 0.0544 |   45.7s |    67,123 tok/s
+ 1454 | 0.0556 |   45.7s |    67,123 tok/s
+ 1455 | 0.0465 |   45.7s |    67,119 tok/s
+ 1456 | 0.0643 |   45.8s |    67,118 tok/s
+ 1457 | 0.0498 |   45.8s |    67,117 tok/s
+ 1458 | 0.0470 |   45.8s |    67,120 tok/s
+ 1459 | 0.0554 |   45.9s |    67,121 tok/s
+ 1460 | 0.0436 |   45.9s |    67,122 tok/s
+
+--- sample step 1460 (loss 0.044) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1461 | 0.0473 |   45.9s |    67,122 tok/s
+ 1462 | 0.0428 |   46.0s |    67,123 tok/s
+ 1463 | 0.0545 |   46.0s |    67,122 tok/s
+ 1464 | 0.0601 |   46.0s |    67,124 tok/s
+ 1465 | 0.0442 |   46.1s |    67,123 tok/s
+ 1466 | 0.0450 |   46.1s |    67,126 tok/s
+ 1467 | 0.0645 |   46.1s |    67,126 tok/s
+ 1468 | 0.0505 |   46.1s |    67,128 tok/s
+ 1469 | 0.0460 |   46.2s |    67,128 tok/s
+ 1470 | 0.0555 |   46.2s |    67,130 tok/s
+ 1471 | 0.0616 |   46.2s |    67,129 tok/s
+ 1472 | 0.0589 |   46.3s |    67,131 tok/s
+ 1473 | 0.0447 |   46.3s |    67,130 tok/s
+ 1474 | 0.0465 |   46.3s |    67,132 tok/s
+ 1475 | 0.0526 |   46.4s |    67,132 tok/s
+ 1476 | 0.0492 |   46.4s |    67,134 tok/s
+ 1477 | 0.0487 |   46.4s |    67,134 tok/s
+ 1478 | 0.0475 |   46.4s |    67,137 tok/s
+ 1479 | 0.0414 |   46.5s |    67,136 tok/s
+ 1480 | 0.0526 |   46.5s |    67,138 tok/s
+
+--- sample step 1480 (loss 0.053) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1481 | 0.0560 |   46.6s |    67,138 tok/s
+ 1482 | 0.0606 |   46.6s |    67,138 tok/s
+ 1483 | 0.0620 |   46.6s |    67,136 tok/s
+ 1484 | 0.0324 |   46.6s |    67,138 tok/s
+ 1485 | 0.0527 |   46.7s |    67,138 tok/s
+ 1486 | 0.0524 |   46.7s |    67,140 tok/s
+ 1487 | 0.0487 |   46.7s |    67,140 tok/s
+ 1488 | 0.0372 |   46.8s |    67,143 tok/s
+ 1489 | 0.0520 |   46.8s |    67,142 tok/s
+ 1490 | 0.0626 |   46.8s |    67,144 tok/s
+ 1491 | 0.0443 |   46.9s |    67,145 tok/s
+ 1492 | 0.0600 |   46.9s |    67,147 tok/s
+ 1493 | 0.0557 |   46.9s |    67,146 tok/s
+ 1494 | 0.0512 |   46.9s |    67,148 tok/s
+ 1495 | 0.0449 |   47.0s |    67,148 tok/s
+ 1496 | 0.0527 |   47.0s |    67,137 tok/s
+ 1497 | 0.0445 |   47.1s |    67,125 tok/s
+ 1498 | 0.0657 |   47.1s |    67,112 tok/s
+ 1499 | 0.0544 |   47.1s |    67,100 tok/s
+ 1500 | 0.0467 |   47.2s |    67,097 tok/s
+
+--- sample step 1500 (loss 0.047) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard
+
+ 1501 | 0.0568 |   47.2s |    67,096 tok/s
+ 1502 | 0.0447 |   47.2s |    67,096 tok/s
+ 1503 | 0.0563 |   47.3s |    67,095 tok/s
+ 1504 | 0.0460 |   47.3s |    67,096 tok/s
+ 1505 | 0.0533 |   47.3s |    67,095 tok/s
+ 1506 | 0.0468 |   47.4s |    67,097 tok/s
+ 1507 | 0.0487 |   47.4s |    67,094 tok/s
+ 1508 | 0.0517 |   47.4s |    67,096 tok/s
+ 1509 | 0.0541 |   47.5s |    67,095 tok/s
+ 1510 | 0.0644 |   47.5s |    67,097 tok/s
+ 1511 | 0.0539 |   47.5s |    67,096 tok/s
+ 1512 | 0.0528 |   47.5s |    67,097 tok/s
+ 1513 | 0.0473 |   47.6s |    67,096 tok/s
+ 1514 | 0.0447 |   47.6s |    67,098 tok/s
+ 1515 | 0.0502 |   47.6s |    67,098 tok/s
+ 1516 | 0.0467 |   47.7s |    67,101 tok/s
+ 1517 | 0.0459 |   47.7s |    67,100 tok/s
+ 1518 | 0.0468 |   47.7s |    67,102 tok/s
+ 1519 | 0.0474 |   47.8s |    67,102 tok/s
+ 1520 | 0.0513 |   47.8s |    67,104 tok/s
+
+--- sample step 1520 (loss 0.051) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard
+
+ 1521 | 0.0539 |   47.8s |    67,103 tok/s
+ 1522 | 0.0535 |   47.9s |    67,104 tok/s
+ 1523 | 0.0496 |   47.9s |    67,101 tok/s
+ 1524 | 0.0551 |   47.9s |    67,092 tok/s
+ 1525 | 0.0529 |   48.0s |    67,080 tok/s
+ 1526 | 0.0731 |   48.0s |    67,067 tok/s
+ 1527 | 0.0508 |   48.1s |    67,057 tok/s
+ 1528 | 0.0481 |   48.1s |    67,046 tok/s
+ 1529 | 0.0513 |   48.1s |    67,041 tok/s
+ 1530 | 0.0488 |   48.2s |    67,041 tok/s
+ 1531 | 0.0482 |   48.2s |    67,043 tok/s
+ 1532 | 0.0454 |   48.2s |    67,041 tok/s
+ 1533 | 0.0683 |   48.2s |    67,043 tok/s
+ 1534 | 0.0428 |   48.3s |    67,044 tok/s
+ 1535 | 0.0460 |   48.3s |    67,046 tok/s
+ 1536 | 0.0579 |   48.3s |    67,046 tok/s
+ 1537 | 0.0554 |   48.4s |    67,048 tok/s
+ 1538 | 0.0473 |   48.4s |    67,046 tok/s
+ 1539 | 0.0567 |   48.4s |    67,049 tok/s
+ 1540 | 0.0682 |   48.5s |    67,048 tok/s
+
+--- sample step 1540 (loss 0.068) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard
+
+ 1541 | 0.0607 |   48.5s |    67,049 tok/s
+ 1542 | 0.0486 |   48.5s |    67,049 tok/s
+ 1543 | 0.0597 |   48.6s |    67,047 tok/s
+ 1544 | 0.0504 |   48.6s |    67,050 tok/s
+ 1545 | 0.0605 |   48.6s |    67,050 tok/s
+ 1546 | 0.0512 |   48.7s |    67,052 tok/s
+ 1547 | 0.0429 |   48.7s |    67,053 tok/s
+ 1548 | 0.0431 |   48.7s |    67,055 tok/s
+ 1549 | 0.0528 |   48.7s |    67,055 tok/s
+ 1550 | 0.0585 |   48.8s |    67,058 tok/s
+ 1551 | 0.0480 |   48.8s |    67,058 tok/s
+ 1552 | 0.0579 |   48.8s |    67,060 tok/s
+ 1553 | 0.0528 |   48.9s |    67,060 tok/s
+ 1554 | 0.0558 |   48.9s |    67,062 tok/s
+ 1555 | 0.0573 |   48.9s |    67,063 tok/s
+ 1556 | 0.0392 |   49.0s |    67,065 tok/s
+ 1557 | 0.0476 |   49.0s |    67,064 tok/s
+ 1558 | 0.0468 |   49.0s |    67,067 tok/s
+ 1559 | 0.0337 |   49.0s |    67,067 tok/s
+ 1560 | 0.0512 |   49.1s |    67,069 tok/s
+
+--- sample step 1560 (loss 0.051) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+ 1561 | 0.0633 |   49.1s |    67,068 tok/s
+ 1562 | 0.0492 |   49.2s |    67,067 tok/s
+ 1563 | 0.0497 |   49.2s |    67,066 tok/s
+ 1564 | 0.0502 |   49.2s |    67,068 tok/s
+ 1565 | 0.0591 |   49.2s |    67,069 tok/s
+ 1566 | 0.0515 |   49.3s |    67,070 tok/s
+ 1567 | 0.0477 |   49.3s |    67,070 tok/s
+ 1568 | 0.0347 |   49.3s |    67,072 tok/s
+ 1569 | 0.0525 |   49.4s |    67,072 tok/s
+ 1570 | 0.0508 |   49.4s |    67,074 tok/s
+ 1571 | 0.0609 |   49.4s |    67,073 tok/s
+ 1572 | 0.0681 |   49.5s |    67,075 tok/s
+ 1573 | 0.0468 |   49.5s |    67,074 tok/s
+ 1574 | 0.0463 |   49.5s |    67,076 tok/s
+ 1575 | 0.0520 |   49.5s |    67,076 tok/s
+ 1576 | 0.0563 |   49.6s |    67,077 tok/s
+ 1577 | 0.0494 |   49.6s |    67,076 tok/s
+ 1578 | 0.0476 |   49.6s |    67,078 tok/s
+ 1579 | 0.0464 |   49.7s |    67,077 tok/s
+ 1580 | 0.0659 |   49.7s |    67,079 tok/s
+
+--- sample step 1580 (loss 0.066) ---
+If you have set yourself on fire, do very well and prevention of the elements of ancontinence Overview The new series highlighting complementary therapies, by combining it
+
+ 1581 | 0.0549 |   49.7s |    67,078 tok/s
+ 1582 | 0.0528 |   49.8s |    67,078 tok/s
+ 1583 | 0.0624 |   49.8s |    67,077 tok/s
+ 1584 | 0.0570 |   49.8s |    67,079 tok/s
+ 1585 | 0.0605 |   49.9s |    67,077 tok/s
+ 1586 | 0.0632 |   49.9s |    67,078 tok/s
+ 1587 | 0.0572 |   49.9s |    67,075 tok/s
+ 1588 | 0.0646 |   50.0s |    67,074 tok/s
+ 1589 | 0.0440 |   50.0s |    67,070 tok/s
+ 1590 | 0.0415 |   50.0s |    67,069 tok/s
+ 1591 | 0.0361 |   50.1s |    67,065 tok/s
+ 1592 | 0.0502 |   50.1s |    67,064 tok/s
+ 1593 | 0.0585 |   50.1s |    67,061 tok/s
+ 1594 | 0.0493 |   50.2s |    67,061 tok/s
+ 1595 | 0.0422 |   50.2s |    67,057 tok/s
+ 1596 | 0.0698 |   50.2s |    67,059 tok/s
+ 1597 | 0.0566 |   50.2s |    67,058 tok/s
+ 1598 | 0.0506 |   50.3s |    67,060 tok/s
+ 1599 | 0.0574 |   50.3s |    67,059 tok/s
+ 1600 | 0.0453 |   50.3s |    67,060 tok/s
+
+--- sample step 1600 (loss 0.045) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+ 1601 | 0.0435 |   50.4s |    67,061 tok/s
+ 1602 | 0.0480 |   50.4s |    67,060 tok/s
+ 1603 | 0.0456 |   50.4s |    67,059 tok/s
+ 1604 | 0.0697 |   50.5s |    67,060 tok/s
+ 1605 | 0.0387 |   50.5s |    67,059 tok/s
+ 1606 | 0.0461 |   50.5s |    67,061 tok/s
+ 1607 | 0.0533 |   50.6s |    67,060 tok/s
+ 1608 | 0.0469 |   50.6s |    67,062 tok/s
+ 1609 | 0.0462 |   50.6s |    67,060 tok/s
+ 1610 | 0.0507 |   50.7s |    67,062 tok/s
+ 1611 | 0.0432 |   50.7s |    67,062 tok/s
+ 1612 | 0.0383 |   50.7s |    67,063 tok/s
+ 1613 | 0.0524 |   50.8s |    67,063 tok/s
+ 1614 | 0.0553 |   50.8s |    67,065 tok/s
+ 1615 | 0.0590 |   50.8s |    67,064 tok/s
+ 1616 | 0.0539 |   50.8s |    67,066 tok/s
+ 1617 | 0.0537 |   50.9s |    67,066 tok/s
+ 1618 | 0.0414 |   50.9s |    67,068 tok/s
+ 1619 | 0.0538 |   50.9s |    67,067 tok/s
+ 1620 | 0.0525 |   51.0s |    67,069 tok/s
+
+--- sample step 1620 (loss 0.053) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard
+
+ 1621 | 0.0673 |   51.0s |    67,069 tok/s
+ 1622 | 0.0502 |   51.0s |    67,069 tok/s
+ 1623 | 0.0554 |   51.1s |    67,068 tok/s
+ 1624 | 0.0530 |   51.1s |    67,070 tok/s
+ 1625 | 0.0455 |   51.1s |    67,068 tok/s
+ 1626 | 0.0457 |   51.2s |    67,070 tok/s
+ 1627 | 0.0485 |   51.2s |    67,070 tok/s
+ 1628 | 0.0473 |   51.2s |    67,072 tok/s
+ 1629 | 0.0512 |   51.3s |    67,072 tok/s
+ 1630 | 0.0447 |   51.3s |    67,073 tok/s
+ 1631 | 0.0568 |   51.3s |    67,073 tok/s
+ 1632 | 0.0363 |   51.3s |    67,074 tok/s
+ 1633 | 0.0442 |   51.4s |    67,073 tok/s
+ 1634 | 0.0549 |   51.4s |    67,072 tok/s
+ 1635 | 0.0594 |   51.4s |    67,059 tok/s
+ 1636 | 0.0537 |   51.5s |    67,050 tok/s
+ 1637 | 0.0353 |   51.5s |    67,040 tok/s
+ 1638 | 0.0471 |   51.6s |    67,029 tok/s
+ 1639 | 0.0568 |   51.6s |    67,018 tok/s
+ 1640 | 0.0585 |   51.6s |    67,018 tok/s
+
+--- sample step 1640 (loss 0.058) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1641 | 0.0472 |   51.7s |    67,017 tok/s
+ 1642 | 0.0470 |   51.7s |    67,018 tok/s
+ 1643 | 0.0429 |   51.7s |    67,017 tok/s
+ 1644 | 0.0381 |   51.8s |    67,019 tok/s
+ 1645 | 0.0526 |   51.8s |    67,018 tok/s
+ 1646 | 0.0471 |   51.8s |    67,020 tok/s
+ 1647 | 0.0596 |   51.9s |    67,020 tok/s
+ 1648 | 0.0581 |   51.9s |    67,022 tok/s
+ 1649 | 0.0556 |   51.9s |    67,022 tok/s
+ 1650 | 0.0392 |   51.9s |    67,024 tok/s
+ 1651 | 0.0467 |   52.0s |    67,024 tok/s
+ 1652 | 0.0508 |   52.0s |    67,026 tok/s
+ 1653 | 0.0515 |   52.0s |    67,025 tok/s
+ 1654 | 0.0545 |   52.1s |    67,027 tok/s
+ 1655 | 0.0454 |   52.1s |    67,025 tok/s
+ 1656 | 0.0672 |   52.1s |    67,028 tok/s
+ 1657 | 0.0466 |   52.2s |    67,027 tok/s
+ 1658 | 0.0550 |   52.2s |    67,029 tok/s
+ 1659 | 0.0494 |   52.2s |    67,028 tok/s
+ 1660 | 0.0451 |   52.2s |    67,030 tok/s
+
+--- sample step 1660 (loss 0.045) ---
+If you have set yourself on fire, regarding out of an exciting and creative way so that industry development for the Grocery Manufacturers Association, Washington, personal space
+
+ 1661 | 0.0521 |   52.3s |    67,030 tok/s
+ 1662 | 0.0509 |   52.3s |    67,032 tok/s
+ 1663 | 0.0618 |   52.4s |    67,031 tok/s
+ 1664 | 0.0402 |   52.4s |    67,033 tok/s
+ 1665 | 0.0375 |   52.4s |    67,032 tok/s
+ 1666 | 0.0521 |   52.4s |    67,034 tok/s
+ 1667 | 0.0501 |   52.5s |    67,034 tok/s
+ 1668 | 0.0554 |   52.5s |    67,036 tok/s
+ 1669 | 0.0452 |   52.5s |    67,036 tok/s
+ 1670 | 0.0455 |   52.6s |    67,039 tok/s
+ 1671 | 0.0636 |   52.6s |    67,039 tok/s
+ 1672 | 0.0457 |   52.6s |    67,041 tok/s
+ 1673 | 0.0495 |   52.7s |    67,040 tok/s
+ 1674 | 0.0456 |   52.7s |    67,041 tok/s
+ 1675 | 0.0547 |   52.7s |    67,041 tok/s
+ 1676 | 0.0484 |   52.7s |    67,043 tok/s
+ 1677 | 0.0500 |   52.8s |    67,041 tok/s
+ 1678 | 0.0358 |   52.8s |    67,041 tok/s
+ 1679 | 0.0345 |   52.8s |    67,038 tok/s
+ 1680 | 0.0505 |   52.9s |    67,037 tok/s
+
+--- sample step 1680 (loss 0.051) ---
+If you have set yourself on fire, diagnosis or I barely know you're doing business. To read about the workshops, click on the document below. Also
+
+ 1681 | 0.0588 |   52.9s |    67,034 tok/s
+ 1682 | 0.0450 |   53.0s |    67,032 tok/s
+ 1683 | 0.0389 |   53.0s |    67,027 tok/s
+ 1684 | 0.0575 |   53.0s |    67,024 tok/s
+ 1685 | 0.0477 |   53.1s |    67,021 tok/s
+ 1686 | 0.0441 |   53.1s |    67,020 tok/s
+ 1687 | 0.0468 |   53.1s |    67,017 tok/s
+ 1688 | 0.0556 |   53.2s |    67,018 tok/s
+ 1689 | 0.0436 |   53.2s |    67,016 tok/s
+ 1690 | 0.0372 |   53.2s |    67,018 tok/s
+ 1691 | 0.0597 |   53.2s |    67,017 tok/s
+ 1692 | 0.0549 |   53.3s |    67,019 tok/s
+ 1693 | 0.0572 |   53.3s |    67,019 tok/s
+ 1694 | 0.0559 |   53.3s |    67,021 tok/s
+ 1695 | 0.0465 |   53.4s |    67,020 tok/s
+ 1696 | 0.0683 |   53.4s |    67,022 tok/s
+ 1697 | 0.0501 |   53.4s |    67,022 tok/s
+ 1698 | 0.0576 |   53.5s |    67,023 tok/s
+ 1699 | 0.0453 |   53.5s |    67,023 tok/s
+ 1700 | 0.0489 |   53.5s |    67,024 tok/s
+
+--- sample step 1700 (loss 0.049) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard
+
+ 1701 | 0.0540 |   53.6s |    67,023 tok/s
+ 1702 | 0.0475 |   53.6s |    67,024 tok/s
+ 1703 | 0.0562 |   53.6s |    67,024 tok/s
+ 1704 | 0.0586 |   53.7s |    67,025 tok/s
+ 1705 | 0.0407 |   53.7s |    67,024 tok/s
+ 1706 | 0.0420 |   53.7s |    67,026 tok/s
+ 1707 | 0.0545 |   53.7s |    67,025 tok/s
+ 1708 | 0.0689 |   53.8s |    67,026 tok/s
+ 1709 | 0.0554 |   53.8s |    67,026 tok/s
+ 1710 | 0.0572 |   53.8s |    67,027 tok/s
+ 1711 | 0.0552 |   53.9s |    67,026 tok/s
+ 1712 | 0.0509 |   53.9s |    67,028 tok/s
+ 1713 | 0.0554 |   53.9s |    67,028 tok/s
+ 1714 | 0.0544 |   54.0s |    67,030 tok/s
+ 1715 | 0.0301 |   54.0s |    67,030 tok/s
+ 1716 | 0.0307 |   54.0s |    67,032 tok/s
+ 1717 | 0.0504 |   54.0s |    67,031 tok/s
+ 1718 | 0.0526 |   54.1s |    67,034 tok/s
+ 1719 | 0.0445 |   54.1s |    67,034 tok/s
+ 1720 | 0.0476 |   54.1s |    67,036 tok/s
+
+--- sample step 1720 (loss 0.048) ---
+If you have set yourself on fire, or bread racks are not suitable for food storage. News of the Week Barrie Spring Studio Tour April 27
+
+ 1721 | 0.0547 |   54.2s |    67,038 tok/s
+ 1722 | 0.0350 |   54.2s |    67,039 tok/s
+ 1723 | 0.0439 |   54.2s |    67,039 tok/s
+ 1724 | 0.0656 |   54.3s |    67,041 tok/s
+ 1725 | 0.0464 |   54.3s |    67,041 tok/s
+ 1726 | 0.0433 |   54.3s |    67,043 tok/s
+ 1727 | 0.0536 |   54.4s |    67,041 tok/s
+ 1728 | 0.0656 |   54.4s |    67,043 tok/s
+ 1729 | 0.0414 |   54.4s |    67,043 tok/s
+ 1730 | 0.0544 |   54.5s |    67,045 tok/s
+ 1731 | 0.0458 |   54.5s |    67,044 tok/s
+ 1732 | 0.0545 |   54.5s |    67,046 tok/s
+ 1733 | 0.0600 |   54.5s |    67,045 tok/s
+ 1734 | 0.0494 |   54.6s |    67,047 tok/s
+ 1735 | 0.0314 |   54.6s |    67,048 tok/s
+ 1736 | 0.0576 |   54.6s |    67,050 tok/s
+ 1737 | 0.0563 |   54.7s |    67,050 tok/s
+ 1738 | 0.0536 |   54.7s |    67,052 tok/s
+ 1739 | 0.0569 |   54.7s |    67,049 tok/s
+ 1740 | 0.0558 |   54.8s |    67,039 tok/s
+
+--- sample step 1740 (loss 0.056) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1741 | 0.0463 |   54.8s |    67,029 tok/s
+ 1742 | 0.0396 |   54.9s |    67,021 tok/s
+ 1743 | 0.0549 |   54.9s |    67,010 tok/s
+ 1744 | 0.0471 |   54.9s |    67,007 tok/s
+ 1745 | 0.0685 |   55.0s |    67,006 tok/s
+ 1746 | 0.0577 |   55.0s |    67,007 tok/s
+ 1747 | 0.0459 |   55.0s |    67,007 tok/s
+ 1748 | 0.0580 |   55.1s |    67,009 tok/s
+ 1749 | 0.0512 |   55.1s |    67,009 tok/s
+ 1750 | 0.0512 |   55.1s |    67,011 tok/s
+ 1751 | 0.0449 |   55.1s |    67,011 tok/s
+ 1752 | 0.0363 |   55.2s |    67,013 tok/s
+ 1753 | 0.0575 |   55.2s |    67,014 tok/s
+ 1754 | 0.0452 |   55.2s |    67,016 tok/s
+ 1755 | 0.0458 |   55.3s |    67,016 tok/s
+ 1756 | 0.0515 |   55.3s |    67,018 tok/s
+ 1757 | 0.0333 |   55.3s |    67,018 tok/s
+ 1758 | 0.0419 |   55.3s |    67,020 tok/s
+ 1759 | 0.0630 |   55.4s |    67,020 tok/s
+ 1760 | 0.0405 |   55.4s |    67,022 tok/s
+
+--- sample step 1760 (loss 0.040) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1761 | 0.0455 |   55.5s |    67,022 tok/s
+ 1762 | 0.0477 |   55.5s |    67,022 tok/s
+ 1763 | 0.0370 |   55.5s |    67,021 tok/s
+ 1764 | 0.0527 |   55.5s |    67,023 tok/s
+ 1765 | 0.0519 |   55.6s |    67,023 tok/s
+ 1766 | 0.0620 |   55.6s |    67,026 tok/s
+ 1767 | 0.0472 |   55.6s |    67,025 tok/s
+ 1768 | 0.0449 |   55.7s |    67,027 tok/s
+ 1769 | 0.0520 |   55.7s |    67,026 tok/s
+ 1770 | 0.0611 |   55.7s |    67,028 tok/s
+ 1771 | 0.0471 |   55.8s |    67,028 tok/s
+ 1772 | 0.0383 |   55.8s |    67,031 tok/s
+ 1773 | 0.0552 |   55.8s |    67,030 tok/s
+ 1774 | 0.0500 |   55.8s |    67,033 tok/s
+ 1775 | 0.0626 |   55.9s |    67,032 tok/s
+ 1776 | 0.0454 |   55.9s |    67,034 tok/s
+ 1777 | 0.0487 |   55.9s |    67,033 tok/s
+ 1778 | 0.0388 |   56.0s |    67,035 tok/s
+ 1779 | 0.0453 |   56.0s |    67,032 tok/s
+ 1780 | 0.0383 |   56.0s |    67,031 tok/s
+
+--- sample step 1780 (loss 0.038) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1781 | 0.0469 |   56.1s |    67,028 tok/s
+ 1782 | 0.0424 |   56.1s |    67,026 tok/s
+ 1783 | 0.0535 |   56.1s |    67,022 tok/s
+ 1784 | 0.0448 |   56.2s |    67,022 tok/s
+ 1785 | 0.0613 |   56.2s |    67,019 tok/s
+ 1786 | 0.0494 |   56.2s |    67,019 tok/s
+ 1787 | 0.0431 |   56.3s |    67,018 tok/s
+ 1788 | 0.0509 |   56.3s |    67,019 tok/s
+ 1789 | 0.0469 |   56.3s |    67,018 tok/s
+ 1790 | 0.0584 |   56.4s |    67,020 tok/s
+ 1791 | 0.0580 |   56.4s |    67,020 tok/s
+ 1792 | 0.0548 |   56.4s |    67,022 tok/s
+ 1793 | 0.0431 |   56.5s |    67,021 tok/s
+ 1794 | 0.0574 |   56.5s |    67,023 tok/s
+ 1795 | 0.0556 |   56.5s |    67,022 tok/s
+ 1796 | 0.0374 |   56.5s |    67,024 tok/s
+ 1797 | 0.0598 |   56.6s |    67,024 tok/s
+ 1798 | 0.0542 |   56.6s |    67,026 tok/s
+ 1799 | 0.0453 |   56.6s |    67,026 tok/s
+ 1800 | 0.0576 |   56.7s |    67,028 tok/s
+
+--- sample step 1800 (loss 0.058) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1801 | 0.0591 |   56.7s |    67,027 tok/s
+ 1802 | 0.0550 |   56.7s |    67,028 tok/s
+ 1803 | 0.0468 |   56.8s |    67,028 tok/s
+ 1804 | 0.0292 |   56.8s |    67,030 tok/s
+ 1805 | 0.0341 |   56.8s |    67,030 tok/s
+ 1806 | 0.0522 |   56.9s |    67,032 tok/s
+ 1807 | 0.0495 |   56.9s |    67,032 tok/s
+ 1808 | 0.0572 |   56.9s |    67,034 tok/s
+ 1809 | 0.0621 |   57.0s |    67,033 tok/s
+ 1810 | 0.0515 |   57.0s |    67,034 tok/s
+ 1811 | 0.0567 |   57.0s |    67,033 tok/s
+ 1812 | 0.0566 |   57.0s |    67,035 tok/s
+ 1813 | 0.0500 |   57.1s |    67,035 tok/s
+ 1814 | 0.0486 |   57.1s |    67,036 tok/s
+ 1815 | 0.0527 |   57.1s |    67,035 tok/s
+ 1816 | 0.0538 |   57.2s |    67,037 tok/s
+ 1817 | 0.0484 |   57.2s |    67,035 tok/s
+ 1818 | 0.0486 |   57.2s |    67,038 tok/s
+ 1819 | 0.0468 |   57.3s |    67,038 tok/s
+ 1820 | 0.0518 |   57.3s |    67,037 tok/s
+
+--- sample step 1820 (loss 0.052) ---
+If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still
+
+ 1821 | 0.0546 |   57.3s |    67,038 tok/s
+ 1822 | 0.0582 |   57.4s |    67,038 tok/s
+ 1823 | 0.0562 |   57.4s |    67,037 tok/s
+ 1824 | 0.0376 |   57.4s |    67,039 tok/s
+ 1825 | 0.0557 |   57.5s |    67,038 tok/s
+ 1826 | 0.0420 |   57.5s |    67,040 tok/s
+ 1827 | 0.0594 |   57.5s |    67,039 tok/s
+ 1828 | 0.0416 |   57.5s |    67,041 tok/s
+ 1829 | 0.0520 |   57.6s |    67,040 tok/s
+ 1830 | 0.0528 |   57.6s |    67,042 tok/s
+ 1831 | 0.0607 |   57.6s |    67,042 tok/s
+ 1832 | 0.0554 |   57.7s |    67,044 tok/s
+ 1833 | 0.0600 |   57.7s |    67,043 tok/s
+ 1834 | 0.0471 |   57.7s |    67,046 tok/s
+ 1835 | 0.0424 |   57.8s |    67,045 tok/s
+ 1836 | 0.0533 |   57.8s |    67,047 tok/s
+ 1837 | 0.0461 |   57.8s |    67,046 tok/s
+ 1838 | 0.0467 |   57.8s |    67,048 tok/s
+ 1839 | 0.0462 |   57.9s |    67,047 tok/s
+ 1840 | 0.0552 |   57.9s |    67,046 tok/s
+
+--- sample step 1840 (loss 0.055) ---
+If you have set yourself on fire, or bread racks are not suitable for food storage. News of the Week Barrie Spring Studio Tour April 27
+
+ 1841 | 0.0468 |   58.0s |    67,036 tok/s
+ 1842 | 0.0483 |   58.0s |    67,027 tok/s
+ 1843 | 0.0689 |   58.0s |    67,017 tok/s
+ 1844 | 0.0569 |   58.1s |    67,008 tok/s
+ 1845 | 0.0580 |   58.1s |    67,000 tok/s
+ 1846 | 0.0545 |   58.2s |    67,000 tok/s
+ 1847 | 0.0556 |   58.2s |    66,999 tok/s
+ 1848 | 0.0449 |   58.2s |    67,000 tok/s
+ 1849 | 0.0516 |   58.2s |    66,999 tok/s
+ 1850 | 0.0590 |   58.3s |    67,000 tok/s
+ 1851 | 0.0499 |   58.3s |    67,000 tok/s
+ 1852 | 0.0372 |   58.3s |    67,002 tok/s
+ 1853 | 0.0575 |   58.4s |    67,001 tok/s
+ 1854 | 0.0346 |   58.4s |    67,003 tok/s
+ 1855 | 0.0468 |   58.4s |    67,002 tok/s
+ 1856 | 0.0458 |   58.5s |    67,004 tok/s
+ 1857 | 0.0537 |   58.5s |    67,003 tok/s
+ 1858 | 0.0588 |   58.5s |    67,004 tok/s
+ 1859 | 0.0388 |   58.6s |    67,004 tok/s
+ 1860 | 0.0384 |   58.6s |    67,005 tok/s
+
+--- sample step 1860 (loss 0.038) ---
+If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had you had two months to say
+
+ 1861 | 0.0421 |   58.6s |    67,004 tok/s
+ 1862 | 0.0415 |   58.7s |    67,005 tok/s
+ 1863 | 0.0496 |   58.7s |    67,004 tok/s
+ 1864 | 0.0590 |   58.7s |    67,006 tok/s
+ 1865 | 0.0637 |   58.8s |    67,005 tok/s
+ 1866 | 0.0525 |   58.8s |    67,007 tok/s
+ 1867 | 0.0588 |   58.8s |    67,007 tok/s
+ 1868 | 0.0424 |   58.8s |    67,008 tok/s
+ 1869 | 0.0441 |   58.9s |    67,008 tok/s
+ 1870 | 0.0493 |   58.9s |    67,010 tok/s
+ 1871 | 0.0422 |   58.9s |    67,008 tok/s
+ 1872 | 0.0454 |   59.0s |    67,010 tok/s
+ 1873 | 0.0456 |   59.0s |    67,010 tok/s
+ 1874 | 0.0387 |   59.0s |    67,012 tok/s
+ 1875 | 0.0499 |   59.1s |    67,011 tok/s
+ 1876 | 0.0436 |   59.1s |    67,012 tok/s
+ 1877 | 0.0391 |   59.1s |    67,009 tok/s
+ 1878 | 0.0546 |   59.1s |    67,007 tok/s
+ 1879 | 0.0503 |   59.2s |    67,006 tok/s
+ 1880 | 0.0537 |   59.2s |    67,007 tok/s
+
+--- sample step 1880 (loss 0.054) ---
+If you have set yourself on fire, regarding this issue, is via the inability to say "I was wrong" a pathological feature of Creationists?
+
+ 1881 | 0.0620 |   59.3s |    67,006 tok/s
+ 1882 | 0.0481 |   59.3s |    67,005 tok/s
+ 1883 | 0.0431 |   59.3s |    67,005 tok/s
+ 1884 | 0.0390 |   59.3s |    67,007 tok/s
+ 1885 | 0.0450 |   59.4s |    67,007 tok/s
+ 1886 | 0.0395 |   59.4s |    67,009 tok/s
+ 1887 | 0.0460 |   59.4s |    67,009 tok/s
+ 1888 | 0.0501 |   59.5s |    67,011 tok/s
+ 1889 | 0.0474 |   59.5s |    67,010 tok/s
+ 1890 | 0.0407 |   59.5s |    67,012 tok/s
+ 1891 | 0.0609 |   59.6s |    67,011 tok/s
+ 1892 | 0.0586 |   59.6s |    67,013 tok/s
+ 1893 | 0.0663 |   59.6s |    67,013 tok/s
+ 1894 | 0.0552 |   59.6s |    67,015 tok/s
+ 1895 | 0.0587 |   59.7s |    67,014 tok/s
+ 1896 | 0.0432 |   59.7s |    67,016 tok/s
+ 1897 | 0.0575 |   59.7s |    67,015 tok/s
+ 1898 | 0.0399 |   59.8s |    67,016 tok/s
+ 1899 | 0.0566 |   59.8s |    67,013 tok/s
+ 1900 | 0.0538 |   59.8s |    67,013 tok/s
+
+--- sample step 1900 (loss 0.054) ---
+If you have set yourself on fire, regarding this issue, is via the inability to say "I was wrong" a pathological feature of Creationists?
+
+ 1901 | 0.0581 |   59.9s |    67,010 tok/s
+ 1902 | 0.0467 |   59.9s |    67,010 tok/s
+ 1903 | 0.0459 |   59.9s |    67,006 tok/s
+ 1904 | 0.0542 |   60.0s |    67,006 tok/s
+ 1905 | 0.0529 |   60.0s |    67,004 tok/s
+
+--- sample end of training (step 1905, loss 0.053) ---
+If you have set yourself on fire, regarding this issue, will accept recall information provided at theam gallery, noted Brian Lynch, senior director of business
+
+Done: 1905 updates in 74.8s. Loss went from 7.654 to 0.053.
+Saved in 'training_outputs/': training_log.txt, training_log.csv, loss_plot.png, generated_samples.txt, model_checkpoint.pt

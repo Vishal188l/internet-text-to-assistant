@@ -1,0 +1,6 @@
+Prompt: "The sky is"
+o200k_base token IDs: [976, 17307, 382]
+Pieces: ['The', ' sky', ' is']
+
+FAILED: 1 of 3 prompt tokens never appeared in the training corpus, so they are not in the model's vocabulary: ' sky'
+The model cannot read or produce tokens it never saw during training.
